@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-label="Bar chart of the Trivsel Gap: personal and social wellbeing score just under 4 of 5 while academic wellbeing scores 3.24 of 5">
+  <rect width="1100" height="520" fill="#fbf9f5"/>
+  <text x="60" y="58" font-weight="700" font-size="28" font-family="Georgia, serif" fill="#1d2733">The Trivsel Gap</text>
+  <text x="60" y="86" font-weight="600" font-size="13.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">Student wellbeing on a five-point scale &#183; 12,000+ students, 100+ Danish upper-secondary institutions</text>
+
+  <!-- plot area: x 240..1020 maps 0..5 ; rows y 150/240/330, h 56 -->
+  <!-- gridlines -->
+  <g stroke="#e3ddd0" stroke-width="2">
+    <line x1="240" y1="120" x2="240" y2="408"/>
+    <line x1="396" y1="120" x2="396" y2="408"/>
+    <line x1="552" y1="120" x2="552" y2="408"/>
+    <line x1="708" y1="120" x2="708" y2="408"/>
+    <line x1="864" y1="120" x2="864" y2="408"/>
+    <line x1="1020" y1="120" x2="1020" y2="408"/>
+  </g>
+  <g text-anchor="middle" font-weight="600" font-size="13" font-family="Helvetica, Arial, sans-serif" fill="#767f89">
+    <text x="240" y="430">0</text><text x="396" y="430">1</text><text x="552" y="430">2</text>
+    <text x="708" y="430">3</text><text x="864" y="430">4</text><text x="1020" y="430">5</text>
+  </g>
+
+  <!-- personal: just under 4 -> 3.9 -> width 156*3.9=608 -->
+  <text x="228" y="172" text-anchor="end" font-weight="700" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Personal</text>
+  <rect x="240" y="138" width="608" height="56" rx="6" fill="#14505c"/>
+  <text x="828" y="174" text-anchor="end" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#fff">just under 4</text>
+
+  <!-- social -->
+  <text x="228" y="262" text-anchor="end" font-weight="700" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Social</text>
+  <rect x="240" y="228" width="608" height="56" rx="6" fill="#14505c"/>
+  <text x="828" y="264" text-anchor="end" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#fff">just under 4</text>
+
+  <!-- academic: 3.24 -> width 505 -->
+  <text x="228" y="352" text-anchor="end" font-weight="700" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Academic</text>
+  <rect x="240" y="318" width="505" height="56" rx="6" fill="#b6491c"/>
+  <text x="725" y="354" text-anchor="end" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#fff">3.24</text>
+
+  <!-- gap annotation -->
+  <rect x="745" y="318" width="103" height="56" fill="#b6491c" opacity=".14"/>
+  <path d="M745 304 h103" stroke="#b6491c" stroke-width="3"/>
+  <path d="M745 298 v12 M848 298 v12" stroke="#b6491c" stroke-width="3"/>
+  <text x="870" y="310" font-weight="700" font-size="15" font-family="Helvetica, Arial, sans-serif" fill="#b6491c" letter-spacing="1">THE ACTIONABLE GAP</text>
+
+  <text x="60" y="478" font-weight="600" font-size="13.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">Students can feel comfortable and befriended — and disengaged from the learning itself. The gap&#8217;s predictors are teachable: self-efficacy,</text>
+  <text x="60" y="498" font-weight="600" font-size="13.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">meaningful work, teacher relationships, and attitude to challenge. Data: Qvortrup &amp; Lykkegaard (2023; 2024), TrivselsLUP.</text>
+</svg>

@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Formation Imperative — A Research Briefing for Educators</title>
+<meta name="description" content="A research-grounded magazine booklet on why competencies must be explicitly taught, what dannelse adds, and how schools can act.">
+<link rel="stylesheet" href="style.css">
+<!--
+  ==================================================================
+  THE FORMATION IMPERATIVE — HTML magazine booklet
+
+  HOW TO EDIT
+  - Each major section is a <section class="article page"> with an id.
+  - Recurring boxes use classes documented in style.css.
+  - Evidence labels:,
+    tag-transcript, tag-inference, tag-gap, tag-classroom.
+  - Image placeholders follow the <figure class="image-placeholder"> pattern;
+    replace with <img src="assets/images/..."> when images exist.
+  - Print: open in a browser, Ctrl/Cmd+P, save as PDF. Print CSS handles
+    page breaks. See README.md in this folder.
+  ==================================================================
+-->
+</head>
+<body>
+
+<!-- ============================ NAVIGATION (screen only) ============================ -->
+<nav class="site-nav screen-only" aria-label="Booklet navigation">
+  <div class="nav-inner">
+    <a class="brand" href="#cover">The Formation Imperative</a>
+    <div class="nav-links">
+      <a href="#contents">Contents</a>
+      <a href="#manifesto">Manifesto</a>
+      <a href="#summary">Summary</a>
+      <a href="#problem">The Problem</a>
+      <a href="#stakes">What&rsquo;s at Stake</a>
+      <a href="#core-idea">The Core Idea</a>
+      <a href="#science">The Science</a>
+      <a href="#motivation">Motivation</a>
+      <a href="#moves">Five Moves</a>
+      <a href="#habits">Ten Habits</a>
+      <a href="#ai">AI</a>
+      <a href="#denmark">Denmark</a>
+      <a href="#blueprint">Blueprint</a>
+      <a href="#tools">Tools</a>
+      <a href="#risks">Risks</a>
+      <a href="#action-plan">Action Plan</a>
+      <a href="#archive">Open Questions</a>
+      <a href="#sources">Sources</a>
+    </div>
+    <button id="mode-toggle" type="button" aria-label="Switch reading mode">Scroll view</button>
+  </div>
+  <div id="progress" aria-hidden="true"></div>
+</nav>
+
+<main>
+
+<!-- ============================ COVER ============================ -->
+<header class="cover" id="cover">
+  <div class="cover-inner">
+    <p class="masthead">A Research Briefing for Educators, School Leaders &amp; Parents</p>
+    <h1>The Formation Imperative</h1>
+    <p class="cover-sub">Competencies do not develop by exposure. They must be taught. The evidence is decisive, the philosophy is older than our schools, and the work can begin tomorrow morning.</p>
+    <p class="cover-strap">
+      Inside: the ten-to-one effect &middot; six principles of learning science &middot;
+      five moves that change a classroom &middot; ten habits for every school &middot;
+      <b>dannelse</b> and the question every skills framework forgets &middot;
+      AI and the camera that did not kill painting &middot; a 90-day blueprint
+    </p>
+    <figure class="cover-art">
+      <img src="assets/images/cover-thinking-classroom.svg" alt="Stylised illustration of three students thinking together at a whiteboard covered in diagrams and a large question mark">
+    </figure>
+  </div>
+  <div class="cover-footer">
+    <span>Evidence &middot; Formation &middot; Practice</span>
+    <span>Edition 1 &middot; June 2026</span>
+  </div>
+</header>
+
+<!-- ============================ TABLE OF CONTENTS ============================ -->
+<section class="page toc toc-page" id="contents" aria-label="Table of contents">
+  <p class="kicker">In this issue</p>
+  <h2>Contents</h2>
+  <hr class="article-rule">
+  <ol>
+    <li><a href="#manifesto"><span class="toc-title">A Short Manifesto</span><span class="toc-desc">What we teach when we stop leaving it to chance</span></a></li>
+    <li><a href="#summary"><span class="toc-title">Executive Summary</span><span class="toc-desc">The whole argument in four pages, with the five numbers that matter</span></a></li>
+    <li><a href="#problem"><span class="toc-title">The Contract That Doesn&rsquo;t Hold</span><span class="toc-desc">Why content immersion fails to produce thinkers — the ten-to-one effect</span></a></li>
+    <li><a href="#stakes"><span class="toc-title">What&rsquo;s at Stake</span><span class="toc-desc">Attention, source evaluation, and the skills AI makes easiest to bypass</span></a></li>
+    <li><a href="#core-idea"><span class="toc-title">The Core Idea: Time and Formation</span><span class="toc-desc">Fifty more TOK hours — and the question every framework forgets</span></a></li>
+    <li><a href="#science"><span class="toc-title">Six Principles Every Educator Must Know</span><span class="toc-desc">The learning-science briefing, with honest caveats</span></a></li>
+    <li><a href="#motivation"><span class="toc-title">Motivation Is a Design Problem</span><span class="toc-desc">Autonomy, competence, relatedness — and the adult threshold</span></a></li>
+    <li><a href="#moves"><span class="toc-title">Five Moves That Change a Classroom</span><span class="toc-desc">The highest-leverage practices in the evidence base</span></a></li>
+    <li><a href="#habits"><span class="toc-title">The Ten Habits</span><span class="toc-desc">A minimum viable transformation for any school</span></a></li>
+    <li><a href="#ai"><span class="toc-title">The Camera Did Not Kill Painting</span><span class="toc-desc">AI as the forcing function that reveals what schools value</span></a></li>
+    <li><a href="#denmark"><span class="toc-title">Proof It Can Survive Reality</span><span class="toc-desc">Dannelse in Danish law, the Trivsel Gap, and Silkeborg Gymnasium</span></a></li>
+    <li><a href="#blueprint"><span class="toc-title">The 90-Day Blueprint</span><span class="toc-desc">Implementation science: structure beats enthusiasm</span></a></li>
+    <li><a href="#tools"><span class="toc-title">Tools, Checklists &amp; Templates</span><span class="toc-desc">Teacher checklists, student routines, a first meeting agenda</span></a></li>
+    <li><a href="#risks"><span class="toc-title">Risks &amp; Misunderstandings</span><span class="toc-desc">The predictable ways this goes wrong</span></a></li>
+    <li><a href="#action-plan"><span class="toc-title">The Action Plan</span><span class="toc-desc">Tomorrow, this term, this year</span></a></li>
+    <li><a href="#archive"><span class="toc-title">Open Questions</span><span class="toc-desc">Where the evidence is thinnest — named plainly</span></a></li>
+    <li><a href="#sources"><span class="toc-title">References</span><span class="toc-desc">The works behind the claims, in author&ndash;date style</span></a></li>
+    <li><a href="#finale"><span class="toc-title">A Final Word</span><span class="toc-desc">The case for starting before you feel ready</span></a></li>
+  </ol>
+</section>
+
+<!-- ============================ MANIFESTO ============================ -->
+<section class="page manifesto-page" id="manifesto">
+  <p class="kicker">Opening call to action</p>
+  <h2>What We Teach When We Stop Leaving It to Chance</h2>
+  <hr class="article-rule">
+  <div class="narrow">
+    <div class="manifesto-block">
+      <p class="lede">Every school says it develops critical thinkers, collaborators, and independent learners. Almost no school teaches those things. We assign demanding content and trust that the thinking will follow — the way a person might scatter seed on a path and trust that a garden will follow. Sometimes it does. Usually it grows only where the soil was already prepared at home.</p>
+      <p>The research is no longer ambiguous. Explicit instruction in thinking skills outperforms immersion by roughly ten to one <span class="citation-note">(Abrami et&nbsp;al., 2008)</span>. Retrieval beats re-reading. Struggle beats fluency. Structure beats exhortation. And the students who lose most when we leave these things to chance are the students who already have the least.</p>
+      <p>This booklet makes one argument and offers one programme of action. The argument: competencies must be explicitly taught, and teaching them well requires answering a question no skills framework asks — <em>who should our students become?</em> The programme: six principles, five classroom moves, ten school habits, and a 90-day implementation blueprint, all drawn from evidence and all feasible in real classrooms with real timetables.</p>
+      <p>Nothing here ends in theory. Every idea in these pages terminates in something a teacher can do with students — most of it this week, some of it tomorrow morning.</p>
+    </div>
+    <div class="action-box next-step">
+      <span class="label">How to read this</span>
+      <p><strong>Leaders:</strong> read the Summary, then jump to <a href="#denmark">Proof</a> and the <a href="#blueprint">Blueprint</a>. <strong>Teachers:</strong> start with the <a href="#science">Six Principles</a>, then <a href="#moves">Five Moves</a> and <a href="#tools">Tools</a>. <strong>Parents and students:</strong> the <a href="#summary">Summary</a> and <a href="#stakes">What&rsquo;s at Stake</a> are written for you too. Skeptics: begin with <a href="#risks">Risks &amp; Misunderstandings</a> — we wrote it first.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ EXECUTIVE SUMMARY ============================ -->
+<section class="page" id="summary">
+  <p class="kicker">Executive summary</p>
+  <h2>The Whole Argument in Four Pages</h2>
+  <p class="deck">What you should understand, what the evidence supports, and what to do about it — before the deep articles begin.</p>
+  <hr class="article-rule">
+  <div class="narrow">
+    <h3>1. The problem</h3>
+    <p>Schools operate on an implicit contract: teach rigorous content and the thinking skills will follow. Meta-analytic evidence breaks that contract. Students exposed to challenging material without explicit competency instruction show almost no measurable gains in critical thinking (<em>d</em>&nbsp;=&nbsp;0.09); students explicitly taught show very large gains (<em>d</em>&nbsp;=&nbsp;0.94) <span class="citation-note">(Abrami et&nbsp;al., 2008)</span>. The gap is largest for disadvantaged students — implicit approaches quietly reproduce inequality.</p>
+
+    <h3>2. The urgency</h3>
+    <p>The same skills schools fail to teach explicitly are the ones digital environments actively erode: sustained attention, source evaluation, and the willingness to struggle. Generative AI accelerates each of these pressures because it makes every developmental struggle optional. A student who outsources the struggle outsources the learning.</p>
+
+    <h3>3. The core idea</h3>
+    <p>This briefing proposes expanding IB Theory of Knowledge from 100 to 150 hours and using the additional time for explicit, evidence-based competency development — framed not as workforce preparation but as <em>dannelse</em>: the Danish and Nordic tradition of forming whole persons capable of self-determination, participation, and solidarity. Skills frameworks tell schools <em>what</em> to teach. Dannelse tells them <em>why it matters</em>.</p>
+
+    <h3>4. The evidence base</h3>
+    <div class="stat-grid">
+      <div class="stat"><span class="num">10&thinsp;:&thinsp;1</span><span class="what">Explicit instruction vs. immersion for critical thinking (d&nbsp;=&nbsp;0.94 vs 0.09) — Abrami et&nbsp;al., 2008</span></div>
+      <div class="stat"><span class="num">80% vs 36%</span><span class="what">One-week retention after self-quizzing vs. re-reading — Roediger &amp; Karpicke, 2006</span></div>
+      <div class="stat"><span class="num">+7 months</span><span class="what">Progress equivalent from explicitly taught metacognition — EEF, 2025</span></div>
+      <div class="stat"><span class="num">259 / 271</span><span class="what">Comparisons in which spaced practice beat cramming — Cepeda et&nbsp;al., 2006</span></div>
+      <div class="stat"><span class="num">3.24 / 5</span><span class="what">Danish students&rsquo; academic wellbeing vs. 80%+ social wellbeing: the Trivsel Gap — Qvortrup &amp; Lykkegaard, 2023</span></div>
+    </div>
+
+    <h3>5. The practice</h3>
+    <p>The research distils into five classroom moves (random groups at vertical surfaces; checking all students&rsquo; understanding; process-level feedback with revision time; model&ndash;practise&ndash;reflect strategy instruction; structured reflection) and ten school-level habits, from daily retrieval practice to intentional technology management. None requires new money. All require deliberate design.</p>
+
+    <h3>6. The implementation</h3>
+    <p>Workshop enthusiasm has a half-life of about two weeks. What survives is structure: one practice at a time, an implementation team, fidelity checks, coaching, and a 90-day staged rollout (Explore &rarr; Prepare &rarr; Deliver &rarr; Sustain) drawn from NIRN and EEF implementation science. Silkeborg Gymnasium — Denmark&rsquo;s largest — shows the institutional version: professional learning communities, not heroic individuals.</p>
+
+    <div class="action-box next-step">
+      <span class="label">Next step</span>
+      <p>If you act on only one page of this booklet: choose <strong>one practice</strong> (we suggest daily retrieval practice), follow the <a href="#blueprint">90-day blueprint</a>, and measure both fidelity and outcomes. Everything else can grow from one stable practice done well.</p>
+    </div>
+
+    <div class="sidebar">
+      <h4>What this booklet is not</h4>
+      <p>It is not a literature survey. It is not a vendor pitch; nothing here is for sale. And it is not a promise of transformation without effort. Every substantive claim carries an author&ndash;date citation, resolved in the <a href="#sources">References</a>; where the evidence is thin or contested, the text says so plainly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 1: THE PROBLEM ============================ -->
+<section class="article page" id="problem">
+  <p class="kicker"><span class="no">Article 01</span>The problem we can no longer ignore</p>
+  <h2>The Contract That Doesn&rsquo;t Hold</h2>
+  <p class="deck">For decades, schools have promised that rigorous content would produce rigorous thinkers. The evidence says otherwise — by a factor of ten.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <p class="lede">Consider a student studying the causes of the Industrial Revolution. With good teaching she learns the dates, the names, the causal chains. But has she learned to evaluate whether a historical source is reliable? Has she practised constructing a causal argument that distinguishes correlation from causation? Has she learned to communicate her analysis persuasively to someone who disagrees? These are distinct competencies. They do not emerge automatically from the content, however well it is taught.</p>
+
+    <p>The implicit contract of schooling — teach demanding material, and thinking skills will follow — is broken. In a meta-analysis of critical thinking interventions spanning decades of research, Abrami and colleagues found that explicit instruction in critical thinking produced a very large effect (<em>d</em>&nbsp;=&nbsp;0.94), while exposure to challenging content without explicit competency instruction produced almost nothing (<em>d</em>&nbsp;=&nbsp;0.09) <span class="citation-note">(Abrami et&nbsp;al., 2008)</span>. The ratio is roughly ten to one. A student who spends a year inside demanding material without being taught how to evaluate evidence, identify assumptions, and construct arguments has not, on the available evidence, become a significantly better thinker. She has become a more knowledgeable one — which is valuable, but insufficient.</p>
+
+    <p>This is not an argument against knowledge. Knowledge is the raw material of thinking; without it, critical analysis has nothing to work on. The argument is that knowledge is necessary but not sufficient. The competencies that transform knowledge into understanding require their own pedagogy.</p>
+
+    <blockquote class="pull-quote">Explicit instruction beats immersion ten to one. The question is no longer <em>whether</em> to teach these competencies — but <em>how</em>.<cite>Abrami et&nbsp;al. (2008), restated</cite></blockquote>
+
+    <h3>Four Frameworks, One Finding</h3>
+    <p>If the argument rested on a single study it could be dismissed. It does not. Four major frameworks — developed by different teams, funded by different organisations, in different countries — converge on substantially the same set of competencies:</p>
+
+    <table>
+      <thead><tr><th>Core competency</th><th>P21 (4Cs)</th><th>IB ATL</th><th>OECD Learning Compass 2030</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Critical thinking</strong></td><td>Learning &amp; Innovation</td><td>Thinking (critical)</td><td>Creating new value</td></tr>
+        <tr><td><strong>Creativity</strong></td><td>Learning &amp; Innovation</td><td>Thinking (creative)</td><td>Creating new value</td></tr>
+        <tr><td><strong>Communication</strong></td><td>Learning &amp; Innovation</td><td>Communication</td><td>Embedded throughout</td></tr>
+        <tr><td><strong>Collaboration</strong></td><td>Learning &amp; Innovation</td><td>Social</td><td>Reconciling tensions</td></tr>
+        <tr><td><strong>Self-direction</strong></td><td>Life &amp; Career</td><td>Self-Management</td><td>Student agency</td></tr>
+        <tr><td><strong>Information literacy</strong></td><td>Information/Media/Tech</td><td>Research</td><td>Creating new value</td></tr>
+      </tbody>
+    </table>
+    <p class="small">Sources: Battelle for Kids (2019); IBO (2015); OECD (2019); the ATC21S project (Griffin, McGaw &amp; Care, 2012) shows the same pattern. The frameworks were not developed in complete isolation, but their distinct institutional mandates and stakeholder bases make the convergence meaningful (Care, Kim &amp; Vista, 2018).</p>
+
+    <p>The convergence is itself evidence. When critical thinking, communication, collaboration, and self-direction appear in every framework despite different origins and constituencies, something fundamental has been identified. Every framework also agrees on a harder point: competencies are situational, develop through practice, and require system-level alignment — none treats them as something to bolt onto existing structures unchanged.</p>
+
+    <div class="sidebar">
+      <h4>Caveat — the frameworks have serious critics</h4>
+      <p>Rotherham and Willingham (2010) argue P21 is too vague to guide curriculum design. Kereluik and colleagues (2013) note the economic bias of corporate-sponsored frameworks. Care, Kim and Vista (2018) name the unsolved assessment problem. These criticisms do not dissolve the convergence — they demand that schools move beyond <em>adopting</em> a framework to building specific learning intentions, success criteria, and assessment practices. A framework is a starting point, not a solution.</p>
+    </div>
+
+    <h3>The Equity Cost of Leaving It to Chance</h3>
+    <p>In a school that relies on content immersion alone, some students still develop strong competencies — typically those whose home environments model argumentation, reading, and self-regulation daily. Others do not. The effect is to reproduce existing inequality: students who arrive with competency advantages extend them; students who arrive without them fall further behind. The meta-analytic evidence shows the benefits of explicit competency instruction are largest for disadvantaged and lower-achieving students <span class="citation-note">(Abrami et&nbsp;al., 2008)</span> — precisely the students who lose most from implicit approaches. Explicit teaching is not just more effective on average. It is more just.</p>
+
+    <h3>Structure Produces What Exhortation Cannot</h3>
+    <p>What does intentional design look like? Peter Liljedahl&rsquo;s Building Thinking Classrooms research offers the cleanest demonstration <span class="citation-note">(Liljedahl, 2020)</span>. Three of its fourteen practices illustrate the principle. <strong>Visibly random groups</strong>, re-drawn every lesson, break social hierarchies within about six weeks and create an expectation of universal participation — in Liljedahl&rsquo;s observations, students in randomised groups entered class expecting to think and contribute, where most students in self-selected or teacher-selected groups expected not to. <strong>Vertical non-permanent surfaces</strong> — whiteboards, windows, chart paper worked on standing up — produce longer, riskier, more continuous thinking, because the marks can be erased and the cost of error collapses. <strong>Thinking tasks</strong> replace procedural repetition with problems that demand reasoning. Combined, these practices produce classrooms where students routinely sustain sixty minutes of continuous thinking — something conventional classrooms rarely achieve.</p>
+
+    <p>The general principle runs through this entire booklet: the most effective interventions change <em>structures</em>, not attitudes. You do not get students to think by telling them to think harder. You get them to think by designing environments where thinking is the path of least resistance.</p>
+
+    <figure>
+      <img src="assets/images/problem-two-classrooms.svg" alt="Split-panel diagram: rows of seated students facing a board, labelled exposure with effect size 0.09, beside standing groups of three at whiteboards, labelled design with effect size 0.94">
+      <figcaption>Two architectures, two outcomes. Conceptual diagram; effect sizes from the Abrami et&nbsp;al. (2008) meta-analysis, classroom structures from Liljedahl (2020).</figcaption>
+    </figure>
+
+    <div class="action-box try-tomorrow">
+      <span class="label">Try this tomorrow</span>
+      <p>Take one lesson this week and randomise groups visibly — draw cards in front of the class, groups of three, no exceptions, no negotiation. Give the day&rsquo;s central problem verbally before students sit down. Notice who talks who never talked before.</p>
+    </div>
+
+    <div class="action-box evidence-box">
+      <span class="label">Evidence base</span>
+      <p>Abrami et&nbsp;al. (2008) meta-analysis; Liljedahl (2020) classroom research programme; Freeman et&nbsp;al. (2014) — across 225 STEM studies, active learning raised performance and lecture-only courses had 55% higher failure rates; framework documents from P21, IBO, OECD, ATC21S. Full references in <a href="#sources">Sources</a>.</p>
+    </div>
+
+    <div class="action-box student-impact">
+      <span class="label">Student impact</span>
+      <p>The students least likely to be taught thinking at home are the most dependent on being taught it at school. Explicit competency instruction is the rare intervention that raises the average <em>and</em> narrows the gap.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 2: WHAT'S AT STAKE ============================ -->
+<section class="article page" id="stakes">
+  <p class="kicker"><span class="no">Article 02</span>The urgency</p>
+  <h2>What&rsquo;s at Stake</h2>
+  <p class="deck">The skills schools fail to teach explicitly are the same skills digital environments are quietly eroding. Three risks are documented. AI accelerates all of them.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <div class="vignette">
+      <span class="vignette-label">Vignette &middot; Icarus</span>
+      <p>Daedalus gave his son two warnings, and we remember only one. Do not fly too high, or the sun will melt the wax — but also: do not fly too low, or the sea will soak the feathers. The danger was never only overreach. It was also timidity disguised as caution. Schools facing new technology hear both warnings badly: some soar into uncritical adoption, others skim the waves of prohibition. Both end in the water.</p>
+    </div>
+
+    <p class="lede">Every new technology provokes fears of cognitive ruin. Plato warned that writing would destroy memory; critics feared novels, then television, then calculators. The concerns contained kernels of truth and were often overblown. The contemporary alarm about digital technology deserves the same scrutiny this booklet asks students to apply to any claim — so what follows distinguishes robust findings from preliminary ones, real mechanisms from speculation. The goal is intentional design, not moral panic.</p>
+
+    <h3>Risk 1 — Attention Under Siege</h3>
+    <p>Attention is not a personality trait; it is a limited resource, and dividing it damages learning. The distraction findings are robust: students with laptop access during lectures perform worse on memory tests (Hembrooke &amp; Gay, 2003); off-task technology use produces measurable performance decrements (Wood et&nbsp;al., 2012). Most striking is the &ldquo;mere presence&rdquo; effect: a smartphone on the desk — switched off, face down — measurably reduced available cognitive capacity, because <em>not</em> attending to it consumes attentional resources <span class="citation-note">(Ward et&nbsp;al., 2017)</span>.</p>
+    <p>Honesty requires a distinction. Distraction during learning is well documented. The stronger claim — that heavy technology use permanently damages attention capacity — is less certain: early findings on media multitaskers (Ophir, Nass &amp; Wagner, 2009) have shrunk under replication, and the mere-presence effect itself rests heavily on one study. Device policies during focused work are still justified — not as discipline, but as protection for working memory.</p>
+
+    <h3>Risk 2 — Source Evaluation in the Age of Plausible Nonsense</h3>
+    <p>Even strong students struggle to evaluate online credibility. Stanford&rsquo;s landmark assessment found that students at every level read <em>within</em> sources rather than checking <em>across</em> them, and were routinely taken in by professional design <span class="citation-note">(Wineburg et&nbsp;al., 2016)</span>. Three mechanisms make this worse than a generation ago: information abundance rewards surface judgments; design democratisation has decoupled apparent credibility from actual credibility; and generative AI can produce plausible falsehood in any register, citing studies that do not exist.</p>
+    <p>The encouraging part: the fix is teachable. Professional fact-checkers outperform both students and professors at evaluating sources — not because they know more, but because they leave the page immediately and read <em>laterally</em>, checking claims and credentials elsewhere <span class="citation-note">(Wineburg &amp; McGrew, 2019)</span>. Students taught lateral reading show measurable improvement.</p>
+
+    <h3>Risk 3 — AI Makes Every Developmental Struggle Optional</h3>
+    <p>Generative AI does not so much create new risks as accelerate existing ones. Every skill this booklet argues must be explicitly taught is a skill AI makes easier to bypass. If AI summarises any text, why read deeply? But deep reading is not information extraction — it builds the inferential capacity that makes future reading possible (Wolf, 2018). If AI drafts instantly, why struggle through composition? But the struggle <em>is</em> the learning: handwritten note-taking beats laptop transcription on conceptual questions precisely because its slowness forces selection and paraphrase <span class="citation-note">(Mueller &amp; Oppenheimer, 2014)</span>, and handwriting engages broader connectivity in learning-related brain networks than typing <span class="citation-note">(Van der Meer &amp; Van der Weel, 2017)</span>. If AI answers every question in seconds, the cultural expectation of productive struggle erodes — and with it the mechanism of durable learning.</p>
+
+    <blockquote class="pull-quote">The shortcuts are rational in the moment. They save time by eliminating exactly the difficulty through which competence develops.<cite>The pattern beneath the three risks</cite></blockquote>
+
+    <p>The pattern beneath all three risks is identical: technology offers a shortcut that bypasses the process through which the skill develops. Skimming bypasses deep reading. Outsourcing judgment to platform design bypasses evaluation. Generated text bypasses composition. This is why the ten-to-one finding matters so urgently: if competencies developed automatically through exposure, these risks would be self-correcting. They are not. When digital environments reduce the occasions for practice, schools must create those occasions deliberately.</p>
+
+    <figure>
+      <img src="assets/images/stakes-shortcut-mechanism.svg" alt="Diagram of three skills — deep reading, evaluating sources, writing — each with a winding path through a zone of productive difficulty and a dotted shortcut that skips it">
+      <figcaption>One mechanism, three risks: every shortcut delivers the product and skips the zone where the learning happens. Conceptual diagram.</figcaption>
+    </figure>
+
+    <div class="action-box teacher-move">
+      <span class="label">Teacher move</span>
+      <p>Name the mechanism for students, once per unit: &ldquo;This task is deliberately effortful. The effort is not the obstacle to the learning — it is the learning.&rdquo; Students who understand <em>why</em> struggle works tolerate far more of it (see <a href="#science">Principle&nbsp;6</a>).</p>
+    </div>
+
+    <div class="action-box student-activity">
+      <span class="label">Student activity — the phone-distance experiment</span>
+      <p>Run Ward&rsquo;s finding as a class experiment: two short retrieval quizzes on different days — one with phones face-down on desks, one with phones in bags outside the room. Compare scores and discuss. Students who <em>generate</em> the evidence rarely dispute it.</p>
+    </div>
+
+    <div class="action-box student-activity">
+      <span class="label">Student activity — lateral reading drill</span>
+      <p>Give pairs a polished, unfamiliar website. Rule: they may not scroll past the first screen until they have opened two other tabs to check who is behind the site and what others say about it. Ten minutes, then verdicts with reasons. Repeat monthly with harder cases, including AI-generated text with planted errors.</p>
+    </div>
+
+    <div class="action-box watch-for">
+      <span class="label">Watch for</span>
+      <p>Moral panic is the failure mode of this argument. Banning technology wholesale teaches nothing and surrenders the chance to build judgment. The position throughout this booklet is <em>deliberate use</em>: protect the struggle where the struggle is the point; use the tools where they amplify thinking.</p>
+    </div>
+
+    <div class="action-box evidence-box">
+      <span class="label">Evidence base</span>
+      <p>Ward et&nbsp;al. (2017); Hembrooke &amp; Gay (2003); Wood et&nbsp;al. (2012); Wineburg et&nbsp;al. (2016); Wineburg &amp; McGrew (2019); Mueller &amp; Oppenheimer (2014); Van der Meer &amp; Van der Weel (2017); Wolf (2018). Replication caveats flagged in text.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 3: THE CORE IDEA ============================ -->
+<section class="article page" id="core-idea">
+  <p class="kicker"><span class="no">Article 03</span>The core idea</p>
+  <h2>Fifty Hours and One Question: Time, and Formation</h2>
+  <p class="deck">The proposal is concrete — expand Theory of Knowledge from 100 to 150 hours. The philosophy behind it is the question every skills framework forgets to ask: <em>who should students become?</em></p>
+  <hr class="article-rule">
+  <div class="body">
+    <p class="lede">If competencies require explicit instruction, they require something schools guard more jealously than money: time. The proposal at the heart of this briefing is to expand IB Theory of Knowledge from 100 to 150 hours and dedicate the additional time to developing students <em>as learners and as individuals</em> — explicit instruction in how learning works, structured practice in the competencies every framework names, and sustained identity work that connects both to who students are becoming. TOK is the natural home for this: it is already the IB&rsquo;s course about knowing, already cross-disciplinary, and already built on reflection rather than content coverage.</p>
+
+    <p>But fifty hours is just a container. What matters is what fills it — and why.</p>
+
+    <h3>The Question Every Framework Forgets</h3>
+    <p>Every competency framework in this booklet answers the question <em>what should students learn?</em> None answers the question that determines whether education succeeds: <em>who should students become?</em> A student who can think critically but feels no responsibility to others is dangerous. A student who collaborates fluently but has never examined her own values is compliant, not formed. Call such students <strong>competent strangers to themselves</strong>: technically capable people who have never been asked the formative questions.</p>
+
+    <p><em>Dannelse</em> — the Danish and Nordic tradition of holistic formation, rooted in Humboldt&rsquo;s <em>Bildung</em>, received through Grundtvig and Klafki <span class="citation-note">(Klafki, 2001; von Oettingen, 2018)</span> — supplies what the checklists lack. It holds that education exists to develop three capacities: <strong>self-determination</strong> (the ability to direct one&rsquo;s own life), <strong>participation</strong> (the ability to engage with others and society), and <strong>solidarity</strong> (commitment to justice and the common good). In the Nordic tradition this unfolds across five dimensions of formation:</p>
+
+    <div class="flow">
+      <div class="step"><b>Self</b>Understanding one&rsquo;s strengths, values and potential — identity built through reflection, challenge and responsible decisions.</div>
+      <div class="step"><b>Social</b>Living well with others: empathy, community (<em>f&aelig;llesskab</em>), navigating conflict and difference with respect.</div>
+      <div class="step"><b>Democratic</b>Becoming an informed, active citizen who understands rights, duties and shared decision-making.</div>
+      <div class="step"><b>Cultural</b>Engaging with heritage — language, history, literature, the arts — and learning to contribute to it.</div>
+      <div class="step"><b>Critical</b>Forming a critical consciousness: questioning, analysing, refusing the passive reception of ideas.</div>
+    </div>
+
+    <p>This is not imported philosophy bolted onto schooling. In Denmark it is law. The Folkeskole Act requires schools to &ldquo;promote the all-round development of the individual pupil&rdquo; and to prepare students &ldquo;to participate, demonstrate mutual responsibility and understand their rights and duties in a free and democratic society.&rdquo; Formation is statute, not aspiration.</p>
+
+    <blockquote class="pull-quote">Skills frameworks tell you what to teach. Dannelse tells you why it matters.<cite>The case for formation, in one sentence</cite></blockquote>
+
+    <h3>Complementary, Not Competing</h3>
+    <table>
+      <thead><tr><th>Aspect</th><th>Dannelse</th><th>21st-century skills</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Origin</strong></td><td>European philosophical tradition (Humboldt, Grundtvig, Klafki)</td><td>Economic and policy discourse (P21, WEF, OECD)</td></tr>
+        <tr><td><strong>Purpose</strong></td><td>Holistic human formation; democratic citizenship</td><td>Workforce preparation; competitiveness</td></tr>
+        <tr><td><strong>Scope</strong></td><td>Identity, values, civic life, character</td><td>Cognitive and interpersonal skills</td></tr>
+        <tr><td><strong>Assessment</strong></td><td>Resists standardised measurement; emphasises reflection and judgment</td><td>Seeks measurable, demonstrable outcomes</td></tr>
+        <tr><td><strong>Knowledge</strong></td><td>Transformative — learning changes who you are</td><td>Foundational — skills build on knowledge</td></tr>
+      </tbody>
+    </table>
+
+    <p>The same competency, taught through different frames, produces different people. &ldquo;Be a clear speaker because employers will hire you&rdquo; develops a skill. &ldquo;As you find your voice, you are learning to participate in democracy, to be heard, and to listen — what kind of speaker do you want to become?&rdquo; develops a person. The skill is identical; the formation is not.</p>
+
+    <div class="sidebar">
+      <h4>Sidebar — the roots and the leaves</h4>
+      <p>Danish educators distinguish <em>self-confidence</em> (the foliage: visible achievement — grades, sport, popularity) from <em>self-esteem</em> (the roots: how you regard yourself independent of performance). Schools that cultivate only foliage grow students who collapse in the first real storm. The dannelse tradition tends the roots first <span class="citation-note">(Alexander &amp; Sandahl, 2016)</span>.</p>
+    </div>
+
+    <h3>What the Fifty Hours Buy</h3>
+    <p>Concretely, the expanded TOK allocation funds three strands, summarised in the <a href="#tools">Tools</a> section: <strong>learning how learning works</strong> (the six principles of Article&nbsp;4, taught to students directly, with practice); <strong>competency studios</strong> (structured cycles in collaboration, argumentation, information literacy and self-direction, embedded in TOK&rsquo;s knowledge questions); and <strong>formation work</strong> (reflection, identity, and ethical reasoning — the dannelse strand, running through the TOK exhibition and essay). Qvortrup&rsquo;s framework of learning as both <em>means and aims</em> justifies the design: the hours target measurable competency gains <em>and</em> a changed relationship to learning itself <span class="citation-note">(Qvortrup &amp; Wiberg, 2017)</span>.</p>
+
+    <div class="research-gap">
+      The 100&rarr;150 hour proposal is an institutional design, not a tested intervention. No study yet links this specific expansion to outcomes. The honest claim: each component rests on strong evidence; the package is a well-grounded hypothesis that should be implemented with the evaluation discipline described in the <a href="#blueprint">Blueprint</a>.
+    </div>
+
+    <figure>
+      <img src="assets/images/core-idea-dannelse-tree.svg" alt="A tree representing dannelse: roots labelled self-esteem and values, a trunk labelled self-determination, five branches for the five dimensions of formation, and fruit labelled participation and solidarity">
+      <figcaption>Dannelse at a glance: roots before foliage. The five dimensions of formation grow from self-determination and bear participation and solidarity as fruit (after Klafki, 2001).</figcaption>
+    </figure>
+
+    <div class="action-box discussion-prompt">
+      <span class="label">Discussion prompt — staffroom or classroom</span>
+      <p>&ldquo;If our school succeeded completely, what kind of person would walk out the door at eighteen?&rdquo; Collect answers verbatim. Notice how few mention grades — and how little of the timetable serves what people actually said.</p>
+    </div>
+
+    <div class="action-box teacher-move">
+      <span class="label">Teacher move</span>
+      <p>Once per unit, attach a formation frame to a competency you already teach: not just &ldquo;today we practise evaluating sources&rdquo; but &ldquo;people who cannot evaluate sources get governed by those who can — this is citizenship, not homework.&rdquo;</p>
+    </div>
+
+    <div class="action-box next-step">
+      <span class="label">Next step</span>
+      <p>Departments outside the IB can run the same logic without TOK: identify your school&rsquo;s equivalent &ldquo;home&rdquo; for explicit competency work (form time, a project block, an existing skills course) and audit its hours against this article&rsquo;s three strands.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 4: SIX PRINCIPLES ============================ -->
+<section class="article page" id="science">
+  <p class="kicker"><span class="no">Article 04</span>What the science says</p>
+  <h2>Six Principles Every Educator Must Know</h2>
+  <p class="deck">Robust, replicated, counterintuitive, and largely ignored in daily practice. None costs money. All require deliberate design.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <div class="vignette">
+      <span class="vignette-label">Vignette &middot; Socrates in the scanner</span>
+      <p>Socrates claimed his only wisdom was knowing what he did not know. Twenty-four centuries later, Dunning and Kruger put numbers to the warning: the least competent are the most confident, because the skill required to perform well is the same skill required to judge performance. Most students study by re-reading and feel fluent. The fluency is the trap. The six principles below are, among other things, an escape route from it.</p>
+    </div>
+
+    <h3>1 &middot; Depth of processing beats time on task</h3>
+    <p>Two students spend the same hour on the same material; one remembers it for weeks, the other forgets by next class. The difference is depth, not time: semantic processing produces roughly three times better recall than surface processing with study time held constant <span class="citation-note">(Craik &amp; Tulving, 1975)</span>. Re-reading, highlighting and note-copying are surface processing masquerading as study. Replace them with tasks that force meaning-making: explain to a partner, generate examples, connect to prior knowledge. The lesson is not &ldquo;study harder&rdquo; but &ldquo;study differently.&rdquo;</p>
+
+    <h3>2 &middot; Retrieval practice is the most powerful free intervention</h3>
+    <p>Students who quiz themselves retain about 80% of material after a week; re-readers retain 36% <span class="citation-note">(Roediger &amp; Karpicke, 2006)</span>. Tests are not just measurement — they are learning events. In classroom implementation research, five-minute daily retrieval quizzes improved performance by roughly a letter grade <span class="citation-note">(Agarwal et&nbsp;al., 2012)</span>. Conditions: low stakes, high frequency, cumulative content. The single highest-leverage change most teachers can make is replacing &ldquo;any questions?&rdquo; with &ldquo;let&rsquo;s see what you remember.&rdquo;</p>
+
+    <h3>3 &middot; Spacing beats cramming — every time</h3>
+    <p>Across 254 experiments, distributed practice beat massed practice in 259 of 271 comparisons <span class="citation-note">(Cepeda et&nbsp;al., 2006)</span>. Interleaving — mixing problem types — beat blocked practice by 43% on delayed tests, even though students rate it as worse while doing it <span class="citation-note">(Rohrer &amp; Taylor, 2007)</span>. Stop teaching topics in sealed units that are never revisited. Spiral back constantly. Students will say it feels harder. The harder feeling is the learning working.</p>
+
+    <h3>4 &middot; Working memory has hard limits — respect them</h3>
+    <p>Conscious thought runs through a workspace that holds roughly four items <span class="citation-note">(Cowan, 2001)</span>. Guided instruction therefore consistently outperforms minimal guidance for novices <span class="citation-note">(Kirschner, Sweller &amp; Clark, 2006)</span>. Cognitive load theory&rsquo;s design rule: minimise extraneous load (clutter, split attention) so working memory is free for the productive load of learning <span class="citation-note">(Sweller, Ayres &amp; Kalyuga, 2011)</span>. Use worked examples before independent practice; break complexity into steps; remove support gradually as expertise grows. The expert can handle open inquiry because her knowledge is automated. The novice cannot — and it is not her fault.</p>
+
+    <h3>5 &middot; Metacognition is the highest-leverage teachable skill</h3>
+    <p>Metacognitive skilfulness accounts for around 17% of variance in learning outcomes, over and above intelligence <span class="citation-note">(Veenman et&nbsp;al., 2006)</span>; teaching it explicitly yields gains equivalent to about seven additional months of progress at low cost <span class="citation-note">(EEF, 2025)</span>. And it is teachable: plan (&ldquo;what is this task asking? which strategy?&rdquo;), monitor (&ldquo;is it working?&rdquo;), evaluate (&ldquo;what would I change?&rdquo;) — built into classroom language until automatic.</p>
+    <p>The practitioner view converges from outside the academy: learning coach Justin Sung argues that the specific technique matters far less than the awareness governing it — &ldquo;If you have really good metacognition&hellip; you can simply reflect, understand what you&rsquo;re doing, and make the changes you need&rdquo; — and that thinking&rsquo;s invisibility is precisely why learning to learn is harder than learning golf <span class="citation-note">(Sung, 2026)</span>. His classroom-ready exercise appears in <a href="#tools">Tools</a> as the Passive&ndash;Active Radar.</p>
+
+    <h3>6 &middot; Productive struggle is not a bug — it is the feature</h3>
+    <p>Conditions that increase errors during practice — spacing, interleaving, generation, variation — consistently produce superior long-term retention and transfer <span class="citation-note">(Bjork &amp; Bjork, 2011)</span>. Students who struggle with problems <em>before</em> instruction outperform those instructed first, despite making more errors and feeling less confident <span class="citation-note">(Kapur, 2016)</span>. Students systematically misjudge this: in a randomised comparison, actively taught students learned more but <em>felt</em> they learned less <span class="citation-note">(Deslauriers et&nbsp;al., 2019)</span>. That gap between perceived and actual learning may be the single most useful thing a teacher can explain to a class.</p>
+
+    <blockquote class="pull-quote">If this feels hard, that is evidence that learning is happening.<cite>The sentence to say out loud — Principle 6, classroom translation</cite></blockquote>
+
+    <div class="sidebar">
+      <h4>Caveat — growth mindset, honestly</h4>
+      <p>The belief that ability grows with strategy and effort is real but modest: the largest replication found d&nbsp;=&nbsp;0.08 <span class="citation-note">(Sisk et&nbsp;al., 2018)</span>, and Dweck herself condemns the poster-and-praise version as &ldquo;false growth mindset.&rdquo; Mindset matters only when embedded in structures that reward strategy, normalise struggle, and give honest feedback — that is, when operationalised through the five principles above. Praising effort without teaching effective strategy tells a struggling student to keep doing the same ineffective thing with more enthusiasm.</p>
+    </div>
+
+    <figure>
+      <img src="assets/images/science-six-principles-card.svg" alt="Reference card with six tiles: depth beats time (3 times recall), retrieval daily (80 versus 36 percent), space it out (259 of 271), respect working memory (about 4 items), teach metacognition (plus 7 months), protect the struggle">
+      <figcaption>The staffroom reference card: six principles, six numbers, six moves. Prints cleanly at A4 from <code>assets/images/science-six-principles-card.svg</code>.</figcaption>
+    </figure>
+
+    <div class="action-box try-tomorrow">
+      <span class="label">Try this tomorrow</span>
+      <p>Open class with a three-question retrieval quiz: one question on yesterday, one on last week, one on last month. No grades, self-marked, two minutes of discussion. That is Principles 2 and 3 installed in five minutes a day.</p>
+    </div>
+
+    <div class="action-box student-activity">
+      <span class="label">Student activity — teach the science to its subjects</span>
+      <p>Give students the 80/36 retrieval figure and the Deslauriers finding, then ask them to audit their own revision honestly: what proportion is re-reading? Have each student design one substitution (self-quizzing, closed-book summary, teaching a peer) and test it for two weeks. Learners who know why the methods work actually use them.</p>
+    </div>
+
+    <div class="action-box planning-question">
+      <span class="label">Planning question</span>
+      <p>Look at next week&rsquo;s plan: where do students <em>retrieve</em> rather than receive? Where does old material resurface? Where is the desirable difficulty — and where have you accidentally smoothed it away?</p>
+    </div>
+
+    <div class="action-box evidence-box">
+      <span class="label">Evidence base</span>
+      <p>Craik &amp; Tulving (1975); Roediger &amp; Karpicke (2006); Agarwal et&nbsp;al. (2012); Cepeda et&nbsp;al. (2006, 2008); Rohrer &amp; Taylor (2007); Cowan (2001); Kirschner et&nbsp;al. (2006); Sweller et&nbsp;al. (2011); Veenman et&nbsp;al. (2006); EEF (2025); Bjork &amp; Bjork (2011); Kapur (2016); Deslauriers et&nbsp;al. (2019); Sisk et&nbsp;al. (2018); Dunlosky et&nbsp;al. (2013).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 5: MOTIVATION ============================ -->
+<section class="article page" id="motivation">
+  <p class="kicker"><span class="no">Article 05</span>What the science says, continued</p>
+  <h2>Motivation Is a Design Problem</h2>
+  <p class="deck">When students are unmotivated, the first question is not &ldquo;what is wrong with the student?&rdquo; but &ldquo;what is wrong with the environment?&rdquo; Resilience, likewise, is trainable — and students are closer to adulthood than schools are willing to treat them.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <div class="vignette">
+      <span class="vignette-label">Vignette &middot; The Stoic in the classroom</span>
+      <p>Marcus Aurelius ruled an empire from a war camp and wrote notes to himself about controlling the only thing he could: his own judgments. The Stoic distinction — what is in my control, what is not — turns out to be a remarkably precise description of healthy student psychology. A grade already given is not in your control. The next hour of study is. The tradition survives because it works.</p>
+    </div>
+
+    <p class="lede">Self-Determination Theory identifies three psychological needs whose satisfaction produces intrinsic motivation: <strong>autonomy</strong> (meaningful choice in what, how, or when), <strong>competence</strong> (the felt experience that effort produces improvement), and <strong>relatedness</strong> (belonging, and work that matters to someone) <span class="citation-note">(Deci &amp; Ryan, 2000)</span>. When all three are met, motivation largely takes care of itself; when any is thwarted — no choice, no feedback, no connection — it degrades. The implication is structural: before diagnosing a motivation problem in a student, audit the environment. The fix is usually in the design.</p>
+
+    <h3>Treat Students as Emerging Adults</h3>
+    <p>Knowles&rsquo;s work on adult learning shows that adults are motivated by problems rather than subjects, need the <em>why</em> before the <em>how</em>, and resist being positioned as passive recipients <span class="citation-note">(Knowles, 1980)</span>. Upper-secondary students are not adults — but they are not children, and the most effective classrooms for this age run on andragogical principles: explain why it matters, offer real choices, respect their experience, hold them to adult standards. &ldquo;You need this for the exam&rdquo; evaporates after the exam. &ldquo;This is how people get deceived by bad arguments, and I am teaching you to see through them&rdquo; attaches learning to identity — and identity-based motivation persists <span class="citation-note">(Oyserman et&nbsp;al., 2006)</span>. The proté&shy;gé effect completes the picture: students who teach material learn it more deeply than students who study it for themselves <span class="citation-note">(Fiorella &amp; Mayer, 2013)</span>.</p>
+
+    <h3>Resilience Starts with Appraisal</h3>
+    <p>The same difficulty produces different outcomes depending on whether it is appraised as <em>threat</em> or <em>challenge</em> <span class="citation-note">(Lazarus &amp; Folkman, 1984)</span>. People holding a &ldquo;stress-is-enhancing&rdquo; mindset perform and feel better under pressure, and that mindset is itself modifiable by brief teaching <span class="citation-note">(Crum et&nbsp;al., 2013)</span>. The strongest single predictor of whether a student attempts a hard task is self-efficacy — built through mastery experiences, models, targeted encouragement, and reinterpreting arousal as readiness <span class="citation-note">(Bandura, 1997)</span>. All four sources are within a teacher&rsquo;s influence. Resilience is not built by speeches. It is built by repeated experience of difficulty followed by success, in an environment that makes the effort&ndash;outcome link visible.</p>
+
+    <blockquote class="pull-quote">Persistence without effective strategy is wasted effort. Without the six principles, grit is just suffering.<cite>The honest reading of the grit literature</cite></blockquote>
+
+    <div class="sidebar">
+      <h4>Caveat — grit, honestly</h4>
+      <p>Grit&rsquo;s predictive power beyond conscientiousness is modest <span class="citation-note">(Cred&eacute; et&nbsp;al., 2017)</span>, and the grit narrative risks blaming individual students for systemic failures. Keep the useful core — persistence matters — and weld it to strategy. A student grinding through ineffective techniques for hours is demonstrating grit, not learning.</p>
+    </div>
+
+    <h3>The Physical Substrate</h3>
+    <p>All of this runs on biology. Restricting sleep to six hours a night for two weeks produces impairment equivalent to two nights of total deprivation <span class="citation-note">(Lim &amp; Dinges, 2010)</span>; a single bout of moderate exercise improves attention and cognitive flexibility for hours <span class="citation-note">(Hillman et&nbsp;al., 2008)</span>. Teachers cannot fix school start times, but they can teach sleep as a learning strategy rather than a lifestyle choice, schedule the hardest thinking away from the post-lunch slot, and treat movement breaks as investment rather than lost time. A school that teaches retrieval practice but ignores sleep is building on sand.</p>
+
+    <div class="action-box teacher-move">
+      <span class="label">Teacher move — the motivation audit</span>
+      <p>For a class that feels flat, score the unit honestly, 1&ndash;5, on three lines: Do students have any real choice? Do they get evidence their effort produces growth? Does the work matter to anyone beyond the teacher? Redesign the lowest line first.</p>
+    </div>
+
+    <div class="action-box student-activity">
+      <span class="label">Student activity — the control audit</span>
+      <p>After a disappointing result, students draw two columns: <em>in my control</em> / <em>not in my control</em>, and sort every factor they can name. Then: one action from the left column for the next attempt. Five minutes, Stoicism operationalised.</p>
+    </div>
+
+    <div class="action-box try-tomorrow">
+      <span class="label">Try this tomorrow</span>
+      <p>Replace one &ldquo;you&rsquo;ll need this for the exam&rdquo; with a true identity frame for the same content. Watch which sentence changes posture in the room.</p>
+    </div>
+
+    <div class="action-box evidence-box">
+      <span class="label">Evidence base</span>
+      <p>Deci &amp; Ryan (2000); Knowles (1980); Oyserman et&nbsp;al. (2006); Fiorella &amp; Mayer (2013); Lazarus &amp; Folkman (1984); Crum et&nbsp;al. (2013); Bandura (1997); Cred&eacute; et&nbsp;al. (2017); Lim &amp; Dinges (2010); Hillman et&nbsp;al. (2008). The Stoic register follows Marcus Aurelius, <em>Meditations</em>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 6: FIVE MOVES ============================ -->
+<section class="article page" id="moves">
+  <p class="kicker"><span class="no">Article 06</span>What teachers can actually do</p>
+  <h2>Five Moves That Change a Classroom</h2>
+  <p class="deck">If you change only five things, the evidence says change these. Each move redistributes effort rather than adding it.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <p class="lede">The research on classroom pedagogy is vast — thinking classrooms, direct instruction, micro-techniques and thinking routines, feedback, assessment literacy, writing instruction, project-based learning, reflective practice. Compressed to its highest-leverage core, five moves remain. They are not a menu of equals; they are the five practices where the effect sizes, the replication record, and the feasibility all line up.</p>
+
+    <h3>Move 1 — Random groups, vertical surfaces</h3>
+    <p>Every lesson: visibly random groups of three, working standing at erasable surfaces. In Liljedahl&rsquo;s research the change in defaults is dramatic — randomised students enter expecting to think and contribute, social hierarchies break within weeks, knowledge moves between groups, and engagement on a good task can run an hour <span class="citation-note">(Liljedahl, 2014; 2020)</span>. Setup cost: a deck of cards and wall space.</p>
+
+    <h3>Move 2 — Check everyone, not volunteers</h3>
+    <p>After every small step of new material, check the understanding of <em>all</em> students — cold-call with warmth, turn-and-talk, response cards, hand signals — never just the three hands that always rise <span class="citation-note">(Rosenshine, 2012)</span>. Working memory holds about four chunks; frequent checks catch overload before misconceptions calcify. Guided practice should run at roughly 80% success before independence. The same evidence base that powers active learning&rsquo;s advantage across 225 STEM studies <span class="citation-note">(Freeman et&nbsp;al., 2014)</span> powers this humble routine.</p>
+
+    <h3>Move 3 — Process feedback, then time to use it</h3>
+    <p>Feedback averages d&nbsp;=&nbsp;0.73, but the average hides a design story: feedback about the <em>process</em> and about <em>self-regulation</em> moves learning forward; grades and person-praise stall or reverse it <span class="citation-note">(Hattie &amp; Timperley, 2007)</span>. When grades accompany comments, students read the grade and ignore the comments <span class="citation-note">(Butler, 1988)</span>. So: comment-only formative feedback, aimed at strategy (&ldquo;check your decimal placement&rdquo; not &ldquo;wrong&rdquo;; &ldquo;how would you verify this?&rdquo; not &ldquo;good job&rdquo;), followed by built-in revision time. Feedback without time to act is data, not feedback.</p>
+
+    <h3>Move 4 — Model, practise, reflect</h3>
+    <p>For writing and every other complex skill: think aloud while doing it (model the decisions, not just the product), then guided practice with feedback, then reflection on what worked. Explicit strategy instruction carries the What Works Clearinghouse&rsquo;s strongest evidence rating for writing <span class="citation-note">(Graham et&nbsp;al., 2016)</span>. Assigning writing is not teaching writing.</p>
+
+    <h3>Move 5 — Structured reflection as routine</h3>
+    <p>Experience without reflection is just activity. Weekly five-minute structured reflections — &ldquo;I used to think&hellip; now I think&hellip;&rdquo;, a decision diary, a productive-struggle log — convert practice into deliberate practice <span class="citation-note">(Zimmerman, 2002; Ericsson et&nbsp;al., 1993)</span>. Structured self-assessment with revision shows effects up to d&nbsp;=&nbsp;0.65 on self-regulated learning and d&nbsp;=&nbsp;0.73 on self-efficacy — but only when criteria, exemplars and revision time are present <span class="citation-note">(Panadero et&nbsp;al., 2017; Andrade, 2019)</span>. Without revision, self-assessment is mere self-rating.</p>
+
+    <blockquote class="pull-quote">Structure produces what exhortation cannot.<cite>The design principle behind thinking classrooms</cite></blockquote>
+
+    <div class="sidebar">
+      <h4>Sidebar — the workload truth</h4>
+      <p>These moves redistribute work; they do not add it. Process comments are faster to write than exhaustive corrections. Self-assessment shifts first-pass quality control to students. Frequent small checks prevent the weekend lost to re-teaching and re-marking. The pattern changes — less marking 30 essays in one sitting, more reading 30 short reflections that shape next week — but the hours do not grow. This is a synthesis across the practices above, not a single-study claim.</p>
+    </div>
+
+    <figure>
+      <img src="assets/images/moves-five-moves-poster.svg" alt="Poster of the five classroom moves, each band showing the move, its evidence, and a one-line teacher script">
+      <figcaption>The five moves with their evidence and a sentence to say out loud. Prints at A4 from <code>assets/images/moves-five-moves-poster.svg</code>.</figcaption>
+    </figure>
+
+    <div class="action-box try-tomorrow">
+      <span class="label">Try this tomorrow</span>
+      <p>Mark one set of work comment-only — two process-level comments per student, no grade — and spend the first ten minutes of the next lesson on silent revision against those comments. Grades can follow a day later; the learning happens in between.</p>
+    </div>
+
+    <div class="action-box teacher-move">
+      <span class="label">Teacher move — the no-opt-out follow-up</span>
+      <p>When a cold-called student says &ldquo;I don&rsquo;t know,&rdquo; respond with a smaller question, then return: &ldquo;Now tell me in your own words.&rdquo; The message — everyone thinks here — is delivered by structure, not exhortation.</p>
+    </div>
+
+    <div class="action-box planning-question">
+      <span class="label">Planning question</span>
+      <p>Which one of the five moves would feel most alien in your classroom? That discomfort usually marks the highest-leverage place to start.</p>
+    </div>
+
+    <div class="action-box student-impact">
+      <span class="label">Student impact</span>
+      <p>Each move transfers control of learning toward the student: visible thinking, revealed misconception, actionable feedback, modelled strategy, owned reflection. The five together are agency, engineered.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 7: TEN HABITS ============================ -->
+<section class="article page" id="habits">
+  <p class="kicker"><span class="no">Article 07</span>What schools can actually do</p>
+  <h2>The Ten Habits</h2>
+  <p class="deck">A minimum viable transformation: not everything a school could do, but the ten highest-leverage changes in what students actually do each day.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <div class="vignette">
+      <span class="vignette-label">Vignette &middot; The bamboo farmer</span>
+      <p>Chinese moso bamboo shows almost nothing above ground for years while it builds root systems below — then grows tens of metres in a single season. The farmer who digs it up in year three to check progress kills it. Habits in schools compound the same way: invisible for a term, then suddenly the culture is different. The discipline is to keep watering before the evidence arrives.</p>
+    </div>
+
+    <p class="lede">There is no shortage of research on what works. There is a catastrophic shortage of research being translated into daily routine. Each habit below closes a specific, documented gap between evidence and typical practice. Together they are deliberately modest: ten changes a real school can sustain.</p>
+
+    <ol>
+      <li><strong>Begin lessons with thinking tasks.</strong> A non-routine problem, given verbally, tackled standing in random groups for the first 15&ndash;20 minutes — engagement through cognition, not compliance <span class="citation-note">(Liljedahl, 2020)</span>.</li>
+      <li><strong>Use retrieval practice every day.</strong> Five minutes, low stakes, cumulative across weeks and units; brain dumps, mini-quizzes, paired recall <span class="citation-note">(Dunlosky et&nbsp;al., 2013)</span>.</li>
+      <li><strong>Teach metacognition explicitly.</strong> Use the EEF seven-step model — activate, instruct, model, memorise, guide, practise, reflect — with think-alouds at its centre <span class="citation-note">(EEF, 2025)</span>.</li>
+      <li><strong>Embed competency language in subject teaching.</strong> Name the competency in the objective, show progression rubrics, align across departments so students meet the same language everywhere.</li>
+      <li><strong>Protect deep reading time.</strong> Sustained engagement with complex print texts; teach annotation; model reading as a visible adult practice. When AI can summarise anything, the capacity for sustained engagement matters more, not less.</li>
+      <li><strong>Maintain handwriting as a cognitive tool.</strong> Notes by hand during learning; typing for production tasks; teach students the encoding science behind the rule <span class="citation-note">(Mueller &amp; Oppenheimer, 2014)</span>.</li>
+      <li><strong>Build collaboration deliberately.</strong> Random groups plus explicit skills (listening, disagreement, checking understanding) plus structured protocols — think-pair-share, jigsaw, Socratic seminar — plus reflection on group process.</li>
+      <li><strong>Connect competencies to dannelse.</strong> Frame every skill within the larger question of who students are becoming; reflection on values and identity is part of the work, not an extra.</li>
+      <li><strong>Design assessment that matches values.</strong> If collaboration and metacognition are valued, collect evidence of them: process evidence, drafts, reflections — not only terminal products.</li>
+      <li><strong>Manage technology intentionally.</strong> Tech-free zones for thinking tasks, deep reading and face-to-face collaboration; teach persuasive design; model intentional use <span class="citation-note">(Wineburg &amp; McGrew, 2019)</span>.</li>
+    </ol>
+
+    <blockquote class="pull-quote">Not everything a school could do — the ten highest-leverage changes in what students actually think, do, and become.<cite>The case for a minimum viable transformation</cite></blockquote>
+
+    <div class="sidebar">
+      <h4>Sidebar — habit 11, used carefully</h4>
+      <p>An eleventh habit is emerging: AI assistants handling the arithmetic of teaching — spaced-retrieval scheduling, first-pass formative comments, habit tracking — while teachers keep the humanity: relationships, judgment, formation. Surveyed teachers using AI weekly report saving around 5.9 hours per week <span class="citation-note">(Gallup, 2025)</span>. Promising and operational — but pilot it on logistics first, and be slow to let automation near anything that touches feedback.</p>
+    </div>
+
+    <div class="action-box next-step">
+      <span class="label">Next step — sequencing, not simultaneity</span>
+      <p>Do not launch ten habits. Pick one (habit 2 — daily retrieval — is the easiest stable win), run it through the <a href="#blueprint">90-day blueprint</a>, then add the next. Ten habits is a three-year culture, not a September memo.</p>
+    </div>
+
+    <div class="action-box discussion-prompt">
+      <span class="label">Discussion prompt — department meeting</span>
+      <p>Which of the ten habits already lives somewhere in our school? Who is quietly doing it well, and what would it take for that practice to survive that person leaving?</p>
+    </div>
+
+    <div class="action-box evidence-box">
+      <span class="label">Evidence base</span>
+      <p>Liljedahl (2020); Dunlosky et&nbsp;al. (2013); EEF (2025); Mueller &amp; Oppenheimer (2014); Wineburg &amp; McGrew (2019); Gallup (2025). Habits 4, 8 and 9 are design syntheses rather than single-study claims.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 8: AI ============================ -->
+<section class="article page" id="ai">
+  <p class="kicker"><span class="no">Article 08</span>The future, honestly</p>
+  <h2>The Camera Did Not Kill Painting</h2>
+  <p class="deck">AI automates the routine performances schools have long mistaken for competence — and in doing so forces the question education should have been asking all along: what is learning actually for?</p>
+  <hr class="article-rule">
+  <div class="body">
+    <p class="lede">When photography arrived in the nineteenth century, portrait painters had every reason to panic — and every reason to be wrong. The camera did not kill painting; it liberated painting from the obligation to reproduce reality, and painting became more essential, more honest, and more itself. AI is the camera of the twenty-first century. If a machine can generate a competent essay, the essay-as-assessment loses its value — not because writing stopped mattering, but because the product is no longer proof of the process.</p>
+
+    <h3>The Moment, Without the Panic</h3>
+    <p>The disruption is real and the discourse is unreliable, often simultaneously. In early 2026 a viral essay by an AI executive claimed his technical job had effectively automated itself; sixty million views followed, alongside predictions of mass entry-level displacement <span class="citation-note">(Shumer, 2026; Kamath, 2026)</span>. Critics answered: hallucinations remain common, reliable autonomous work is unproven at scale <span class="citation-note">(Marcus, 2026)</span>, and the Yale Budget Lab found occupational shifts through late 2025 no faster than during the internet&rsquo;s arrival <span class="citation-note">(Yale Budget Lab, 2026)</span>. Meanwhile the documented near-term effect on workers is not unemployment but <em>intensification</em>: in HBR-reported research, AI tools led workers to attempt more and more varied tasks, and by month six 62% of intensive entry-level users reported burnout, anxiety, or decision paralysis <span class="citation-note">(Ranganathan &amp; Ye, 2026)</span>. Field evidence shows genuine gains too — generative AI assistance raised novice customer-support productivity by about 14% <span class="citation-note">(Brynjolfsson et&nbsp;al., 2023)</span>.</p>
+    <p>For schools, the precise employment forecast matters less than the psychological one: today&rsquo;s students face not a single disruption but a sustained demand to redefine what they do and who they are, repeatedly, across a career. That is a formation problem — which is why a booklet about dannelse ends up being a booklet about AI.</p>
+
+    <h3>Four Capacities to Protect</h3>
+    <div class="flow">
+      <div class="step"><b>Productive struggle</b>AI produces answers instantly; it cannot develop understanding through effort. A student who skips the struggle skips the learning.</div>
+      <div class="step"><b>Reflective practice</b>Stepping back from one&rsquo;s own thinking, finding the gaps, adjusting — the metacognitive core no tool supplies.</div>
+      <div class="step"><b>Ethical reasoning</b>Epistemic responsibility: what does it mean to &ldquo;know&rdquo; what a machine asserted? TOK&rsquo;s home ground, suddenly urgent.</div>
+      <div class="step"><b>Identity formation</b>Working through hard ideas is not just learning content — it is becoming someone. Dannelse names what cannot be outsourced.</div>
+    </div>
+
+    <blockquote class="pull-quote">We are not our tools. We never have been.<cite>Eric Markowitz (as cited in NetworkChuck, 2026)</cite></blockquote>
+
+    <h3>Neither Prohibition Nor Capitulation</h3>
+    <p>The school&rsquo;s response must be structural, and it has three parts. <strong>Transparency:</strong> teach what AI is, where it fails, and what it cannot do — embedded in every subject, not quarantined in an &ldquo;AI literacy&rdquo; unit. <strong>Process over product:</strong> when the product can be generated, assess what cannot — oral examinations, thinking-process portfolios, peer teaching, problem-solving walkthroughs, growth over time. A portfolio documenting a student&rsquo;s initial confusion, dead ends, and evolving understanding assesses exactly what matters; AI can write the essay, but it cannot fake the authentic record of a mind grappling with uncertainty. <strong>Deliberate use:</strong> protect the struggle where the struggle is the point (first drafts, retrieval, argument construction); deploy AI where it amplifies thinking (feedback on a finished draft, generating practice questions, critiquing a position the student has already formed).</p>
+
+    <p>For IB schools, CAS is the practical arena where this lands: student-driven projects in creativity, activity and service build precisely the initiative, perseverance and reflection that no generated artefact can substitute — reference experiences of human agency <span class="citation-note">(IBO, 2015)</span>.</p>
+
+    <figure>
+      <img src="assets/images/ai-camera-painting.svg" alt="Diptych: a nineteenth-century bellows camera beside an easel with an expressive abstract painting, mirrored by an AI chip beside a student's hand-annotated draft">
+      <figcaption>1839 and 2026, the same hinge: when the machine takes the product, the process becomes the point. Conceptual illustration.</figcaption>
+    </figure>
+
+    <div class="research-gap">
+      Most claims about AI&rsquo;s effect on <em>learning</em> (rather than work) remain mechanistic extrapolations, not measured outcomes. Schools adopting AI policies should treat them as experiments with fidelity and outcome measures, and the field needs longitudinal studies of AI-permitted vs. struggle-protected task design.
+    </div>
+
+    <div class="action-box teacher-move">
+      <span class="label">Teacher move — the two-column task audit</span>
+      <p>Take your next unit and sort every task: <em>struggle-protected</em> (AI off — the difficulty is the point) or <em>AI-amplified</em> (AI on, with a defined role). Tell students which column each task is in and why. Ambiguity, not the tool, is what corrodes integrity.</p>
+    </div>
+
+    <div class="action-box student-activity">
+      <span class="label">Student activity — break the machine</span>
+      <p>Give students an AI-generated explanation of a topic they know well, seeded with two subtle errors. Their job: find the errors, document how they verified, and write the corrected version. Critical evaluation of fluent nonsense is the literacy of the decade.</p>
+    </div>
+
+    <div class="action-box discussion-prompt">
+      <span class="label">Discussion prompt</span>
+      <p>&ldquo;If AI could complete every task your teachers assign, which tasks would still be worth doing?&rdquo; — then the harder follow-up: &ldquo;What does your answer say about what school is for?&rdquo;</p>
+    </div>
+
+    <div class="action-box evidence-box">
+      <span class="label">Evidence base</span>
+      <p>Ranganathan &amp; Ye (2026); Brynjolfsson et&nbsp;al. (2023); Yale Budget Lab (2026); Marcus (2026); Gallup (2025); IBO (2015). The 2026 viral-essay episode is documented from primary and rebuttal sources; opinion pieces are cited as such.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 9: DENMARK / PROOF ============================ -->
+<section class="article page" id="denmark">
+  <p class="kicker"><span class="no">Article 09</span>Proof of concept</p>
+  <h2>Proof It Can Survive Reality</h2>
+  <p class="deck">Philosophy without implementation is aspiration. Danish law, a 12,000-student dataset, and Denmark&rsquo;s largest gymnasium show formation surviving contact with budgets, timetables, and teenagers.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <p class="lede">The skeptic&rsquo;s fair question about everything so far: does any of it survive a real institution? Denmark offers three layers of answer — policy, evidence, and a working school.</p>
+
+    <h3>Policy: Formation Is Already Operational</h3>
+    <p>The 2014 Folkeskole reform set three goals that read like this booklet&rsquo;s thesis in statute: all students should reach their potential; the influence of social background on outcomes should shrink; and wellbeing should be treated alongside achievement. Structurally it moved the system from roughly 3,000 itemised knowledge targets to competency goals, made wellbeing surveys mandatory, and framed teaching as collective practice rather than private craft <span class="citation-note">(Danish Ministry of Education, 2014)</span>. Denmark is not an unambiguous success story — reform fatigue and implementation gaps are well documented — but it proves the agenda can be written into the operating system of a national school system.</p>
+
+    <h3>Evidence: The Trivsel Gap</h3>
+    <p>The TrivselsLUP research programme — more than 12,000 students across 100+ upper-secondary institutions — separates wellbeing into three dimensions: personal, social, and <em>academic</em> (feeling glad, motivated and engaged in the work itself). The headline finding is an asymmetry: over 80% of Danish students report high personal and social wellbeing, while academic wellbeing lags at 3.24 on a five-point scale <span class="citation-note">(Qvortrup &amp; Lykkegaard, 2023; 2024)</span>. A student can be comfortable, befriended, and completely disengaged from learning — simultaneously.</p>
+    <p>The gap is actionable because its predictors are teachable: self-efficacy, meaningful learning, teacher&ndash;student relationships, and the student&rsquo;s attitude to academic challenge — which is to say, the contents of Articles 4 and 5. Qvortrup&rsquo;s related work adds two warnings with practical teeth: inclusion is not binary (a student can be spatially present, relationally connected, and didactically excluded at once <span class="citation-note">(Qvortrup &amp; Qvortrup, 2018)</span>), and dropout behaves like progressive disengagement that plausibly begins at the academic-wellbeing level — a working hypothesis, the source notes, not an established sequence.</p>
+
+    <blockquote class="pull-quote">Attend to the conditions of learning, not just its content.<cite>Qvortrup&rsquo;s central message to practitioners</cite></blockquote>
+
+    <h3>Practice: Silkeborg Gymnasium</h3>
+    <p>Denmark&rsquo;s largest gymnasium (~1,250 students) organises its mission around <em>personlig myndighed</em> — personal agency: the capacity to relate reflectively and responsibly to oneself and one&rsquo;s surroundings. Three structures make that more than a slogan <span class="citation-note">(Silkeborg Gymnasium, 2024; 2025)</span>:</p>
+    <ul>
+      <li><strong>The Learning Laboratory.</strong> Professional learning communities in which teachers research their own classrooms: plan, implement, observe each other, evaluate, and disseminate findings to the whole faculty. Innovations survive the innovator&rsquo;s departure because they are documented and shared. One PLF group designed lessons where students wrote first without AI, then critically evaluated AI alternatives, then revised — and published the rubrics school-wide.</li>
+      <li><strong>Klimadannelse.</strong> Climate education run as a formation question — &ldquo;what does it mean to be a responsible person in an era of climate change?&rdquo; — integrated across subjects, school operations, and student democratic action, rather than bolted on as a green unit.</li>
+      <li><strong>Digital dannelse.</strong> All staff trained in AI competency; subject-specific pilots; one governing principle — AI must be <em>l&aelig;ringsfremmende</em>, learning-promoting <span class="citation-note">(Gymnasieskolen, 2025)</span>.</li>
+    </ul>
+
+    <div class="sidebar">
+      <h4>Sidebar — what Silkeborg has not solved</h4>
+      <p>The case is instructive because it is honest. Students are consulted but not co-designers of the competency agenda. Assessment of formation remains underdeveloped. And the link from promising institutional process to measured student outcomes has not been convincingly closed. A school copying Silkeborg should copy its structures <em>and</em> its unanswered questions.</p>
+    </div>
+
+    <h3>Five Principles That Transfer</h3>
+    <ol>
+      <li>Embed competency work in <strong>structures</strong>, not individual heroism.</li>
+      <li>When new challenges arrive (AI, climate), frame them as <strong>formation questions</strong>.</li>
+      <li>Hold <strong>tradition and innovation</strong> together deliberately.</li>
+      <li>Make <strong>professional learning as intentional as student learning</strong> — teachers need the same competencies they teach.</li>
+      <li><strong>Measure what matters</strong> — and hold space for what resists measurement.</li>
+    </ol>
+
+    <figure>
+      <img src="assets/images/denmark-trivsel-gap.svg" alt="Bar chart: personal and social wellbeing score just under 4 out of 5, academic wellbeing scores 3.24, with the difference shaded and labelled the actionable gap">
+      <figcaption>The Trivsel Gap, drawn from the actual TrivselsLUP figures: personal and social wellbeing just under 4/5; academic wellbeing 3.24/5 (Qvortrup &amp; Lykkegaard, 2023; 2024).</figcaption>
+    </figure>
+
+    <div class="action-box try-tomorrow">
+      <span class="label">Try this tomorrow</span>
+      <p>Ask one class to rate two sentences from 1&ndash;5 anonymously: &ldquo;I feel I belong at this school&rdquo; and &ldquo;I feel engaged and motivated by the work itself.&rdquo; If your local Trivsel Gap appears, you have your staffroom conversation — and your evidence that comfort is not engagement.</p>
+    </div>
+
+    <div class="action-box planning-question">
+      <span class="label">Planning question — leaders</span>
+      <p>What is your school&rsquo;s equivalent of the Learning Laboratory? If a brilliant practice exists in room 14, what structure — not which person — carries it to room 15?</p>
+    </div>
+
+    <div class="action-box student-impact">
+      <span class="label">Student impact</span>
+      <p>The Trivsel Gap reframes the student experience: disengagement is not ingratitude or laziness; it is a measurable condition with teachable predictors. Closing it raises both wellbeing and achievement — the reform&rsquo;s founding bet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ARTICLE 10: BLUEPRINT ============================ -->
+<section class="article page" id="blueprint">
+  <p class="kicker"><span class="no">Article 10</span>Implementation</p>
+  <h2>The 90-Day Blueprint</h2>
+  <p class="deck">Workshop enthusiasm has a half-life of about two weeks. What survives is structure: one practice, an implementation team, fidelity checks, and a staged rollout.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <p class="lede">A teacher returns from professional development inspired, tries the new approach, hits friction — the timetable resists, colleagues are skeptical, students balk at the unfamiliar — and reverts within a fortnight. This pattern is not a motivation failure; it is a design failure. Implementation science&rsquo;s core finding is blunt: identifying an effective practice and implementing it reliably are two different problems, and the second has its own methods <span class="citation-note">(Fixsen et&nbsp;al., 2005)</span>.</p>
+
+    <p>Two frameworks anchor the blueprint. NIRN&rsquo;s Active Implementation Frameworks supply five elements — a usable innovation, an implementation team, implementation drivers, staged rollout, and improvement cycles. The EEF&rsquo;s school guidance translates them into four phases <span class="citation-note">(EEF, 2024)</span>. The key concept throughout is <strong>fidelity</strong>: not rigid sameness, but the verified presence of the active ingredients that make a practice work.</p>
+
+    <div class="flow">
+      <div class="step"><b>Explore &middot; wks 1&ndash;3</b>Define the student problem precisely (&ldquo;students submit first drafts and resist feedback&rdquo;, not &ldquo;students need better skills&rdquo;). Choose ONE practice. Name its active ingredients. Output: a one-page problem statement.</div>
+      <div class="step"><b>Prepare &middot; wks 4&ndash;6</b>Form a team of 6&ndash;10 with real middle-leader ownership. Train properly (multiple sessions, modelling, practice — not a one-off). Pre-empt barriers; adapt timetables and materials. Build buy-in by dialogue, not memo.</div>
+      <div class="step"><b>Deliver &middot; wks 7&ndash;11</b>Launch with coaching cycles: observation, feedback against a short fidelity checklist, weekly barrier-solving. Target: active ingredients present in ~80% of observed lessons. Celebrate early wins visibly.</div>
+      <div class="step"><b>Sustain &middot; wk 12+</b>Embed in induction and normal planning. Monitor for drift; retrain fast when found. Scale to other subjects only after the practice is boringly stable where it started.</div>
+    </div>
+
+    <blockquote class="pull-quote">Structure beats enthusiasm every time.<cite>The first rule of school improvement</cite></blockquote>
+
+    <h3>The Five Predictable Failure Modes</h3>
+    <ol>
+      <li><strong>Launching too many initiatives at once.</strong> Nothing stabilises. One practice until reliable.</li>
+      <li><strong>Confusing announcement with implementation.</strong> Telling teachers is not training, practice, feedback, and time.</li>
+      <li><strong>Tracking outcomes but not fidelity.</strong> If results improve while fidelity is low, you improved by luck — and luck drifts.</li>
+      <li><strong>Weak middle-leader ownership.</strong> If only senior leaders care, the work fragments at the department door.</li>
+      <li><strong>Scaling before stability.</strong> Premature expansion dilutes the practice everywhere at once.</li>
+    </ol>
+
+    <div class="sidebar">
+      <h4>Sidebar — a worked example</h4>
+      <p>A mathematics department selects explicit metacognitive instruction. <em>Explore:</em> active ingredients are genuine think-alouds, planning time before solving, honest reflection after. <em>Prepare:</em> staff study the EEF guidance, watch model videos, design the planning protocol. <em>Deliver:</em> weekly observations find some think-alouds merely narrate steps rather than expose reasoning; the team adjusts. <em>Sustain:</em> planning prompts are printed into curriculum materials and new-teacher induction. Twelve weeks, one practice, still alive a year later.</p>
+    </div>
+
+    <div class="research-gap">
+      Realistic timescale honesty: implementation research puts full, durable fidelity at two to four years, not one term. The 90-day blueprint produces a <em>stable first practice</em> — the foundation, not the finished building.
+    </div>
+
+    <div class="action-box teacher-move">
+      <span class="label">Teacher move — the personal blueprint</span>
+      <p>The same staging works for one classroom: pick one move from Article&nbsp;6, define its active ingredients, run it daily for six weeks before judging it, and ask a colleague to watch twice against a three-line checklist. Teachers deserve implementation science too.</p>
+    </div>
+
+    <div class="action-box planning-question">
+      <span class="label">Planning question — leadership team</span>
+      <p>List every initiative currently &ldquo;live&rdquo; in your school. Which single one, done with full fidelity, would most change what students do daily? What would you need to pause to do it properly?</p>
+    </div>
+
+    <div class="action-box next-step">
+      <span class="label">Next step</span>
+      <p>Use the first-meeting agenda in <a href="#tools">Tools</a> to convene an implementation team this month. The Explore phase needs three weeks and no budget.</p>
+    </div>
+
+    <div class="action-box evidence-box">
+      <span class="label">Evidence base</span>
+      <p>Fixsen et&nbsp;al. (2005); NIRN Active Implementation Frameworks; EEF (2024) <em>A School&rsquo;s Guide to Implementation</em>; EEF (2025) metacognition guidance; RE-AIM evaluation framework (Glasgow et&nbsp;al., 1999) for the measurement layer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ TOOLS ============================ -->
+<section class="article page" id="tools">
+  <p class="kicker"><span class="no">Section 11</span>The toolkit</p>
+  <h2>Tools, Checklists &amp; Templates</h2>
+  <p class="deck">Everything in this section is designed to be lifted straight off the page — printed, photocopied, or pinned to a wall.</p>
+  <hr class="article-rule">
+  <div class="body">
+
+    <div class="spread cols-2">
+      <div class="checklist teacher-tool">
+        <h4>Teacher checklist — one good lesson</h4>
+        <ul>
+          <li>Opens with retrieval: 3 questions spanning yesterday / last week / last month</li>
+          <li>New material in small steps, with a check of <em>all</em> students after each step</li>
+          <li>At least one task demanding generation or reasoning, not procedure-following</li>
+          <li>Difficulty named as productive at least once (&ldquo;hard means it&rsquo;s working&rdquo;)</li>
+          <li>Feedback aimed at process or strategy, never at the person</li>
+          <li>Devices absent or assigned a defined role for each task</li>
+          <li>Closes with two minutes of reflection: &ldquo;what do I know now that I didn&rsquo;t at 9am?&rdquo;</li>
+        </ul>
+      </div>
+
+      <div class="checklist teacher-tool">
+        <h4>Teacher checklist — one good unit</h4>
+        <ul>
+          <li>One named competency taught explicitly alongside the content</li>
+          <li>Old material spirals back at least twice (spacing)</li>
+          <li>Problem types mixed in practice sets (interleaving)</li>
+          <li>One model&ndash;practise&ndash;reflect cycle for a complex skill</li>
+          <li>Comment-only feedback round with built-in revision time</li>
+          <li>One struggle-protected task and one AI-amplified task, labelled</li>
+          <li>Exemplars analysed <em>before</em> students produce (assessment literacy)</li>
+          <li>Formation frame: why this competency matters for who they are becoming</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="spread cols-2">
+      <div class="checklist student-routine">
+        <h4>Student routine — the Passive&ndash;Active Radar</h4>
+        <p class="small">Builds the metacognitive &ldquo;radar&rdquo; (Sung, 2026)</p>
+        <ul>
+          <li>Divide a sheet into two columns: P (passive) and A (active)</li>
+          <li>Start studying in active mode — e.g. read as if you must teach it</li>
+          <li>Each time you notice you have drifted passive, tick P and note what happened</li>
+          <li>Goal over a month: faster detection, quicker switch back</li>
+          <li>Weekly review: what triggers your passive drift? What re-activates you?</li>
+        </ul>
+      </div>
+
+      <div class="checklist student-routine">
+        <h4>Student routine — Plan, Monitor, Evaluate</h4>
+        <p class="small">The self-regulation cycle <span class="citation-note">(Zimmerman, 2002)</span></p>
+        <ul>
+          <li><strong>Before:</strong> What is this task asking? Which strategy will I use? What will be hard?</li>
+          <li><strong>During:</strong> Is the strategy working? Do I understand, or only recognise?</li>
+          <li><strong>After:</strong> What worked? What would I change? What is my evidence of learning?</li>
+          <li>Once a week, write the answers down — two minutes, dated, kept</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="spread cols-2">
+      <div class="checklist student-routine">
+        <h4>Student routine — revision that works</h4>
+        <ul>
+          <li>Close the book; write everything you remember (brain dump)</li>
+          <li>Check, correct, and mark the gaps — gaps are the study plan</li>
+          <li>Space it: same topic again in 2 days, then a week, then a month</li>
+          <li>Mix topics in one session; confusion now is retention later</li>
+          <li>Explain one hard idea aloud to someone — or to a wall</li>
+          <li>Phone in another room. Not face down. Another room.</li>
+        </ul>
+      </div>
+
+      <div class="checklist teacher-tool">
+        <h4>Template — first implementation meeting (45 min)</h4>
+        <ul>
+          <li>10&prime; — The problem, in one sentence each: what do students do (not feel) that we want to change?</li>
+          <li>10&prime; — Agree ONE precise problem statement, written down</li>
+          <li>10&prime; — Candidate practices (this booklet&rsquo;s Articles 6&ndash;7 are the menu); choose one</li>
+          <li>10&prime; — Name its active ingredients: what must be present in every lesson for this to count?</li>
+          <li>5&prime; — Assign: team members, a fidelity-checklist drafter, a date 14 days out</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <h4>For TOK teachers — three entry points</h4>
+      <p>The natural homes for this work in TOK are already on your calendar. The <strong>exhibition</strong>: have students choose objects through the lens of formation — what does this object say about how knowledge shapes who we become? The <strong>essay</strong>: knowledge questions about evidence, certainty, and AI-generated claims are live instances of Articles 2 and 8. And a <strong>six-lesson opener</strong>: one lesson each on the six principles of Article 4, taught to students as knowledge claims to be examined — retrieval quizzes as epistemology in miniature.</p>
+    </div>
+
+    <div class="action-box discussion-prompt">
+      <span class="label">Discussion prompts — ready to use</span>
+      <ul>
+        <li>With students: &ldquo;What is the difference between feeling like you know something and knowing it? How could you test the difference tonight?&rdquo;</li>
+        <li>With students: &ldquo;Which school tasks would still matter if AI could do them? Why?&rdquo;</li>
+        <li>With colleagues: &ldquo;Our students are socially comfortable. Are they academically engaged? How would we know?&rdquo;</li>
+        <li>With parents: &ldquo;What do you hope your child becomes — and what does the timetable say we are optimising for instead?&rdquo;</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ RISKS ============================ -->
+<section class="article page" id="risks">
+  <p class="kicker"><span class="no">Section 12</span>Honest warnings</p>
+  <h2>Risks &amp; Misunderstandings</h2>
+  <p class="deck">The predictable ways this agenda goes wrong — written down in advance, so they can be avoided rather than discovered.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <div class="action-box watch-for implementation-risk">
+      <span class="label">Watch for — the poster trap</span>
+      <p>Growth mindset displays, &ldquo;grit&rdquo; assemblies, and competency wall art change nothing by themselves; the replication record on mindset-as-message is d&nbsp;=&nbsp;0.08 <span class="citation-note">(Sisk et&nbsp;al., 2018)</span>. If a strategy can be fully implemented by the reprographics department, it is not a strategy.</p>
+    </div>
+    <div class="action-box watch-for implementation-risk">
+      <span class="label">Watch for — skills without knowledge</span>
+      <p>This is not a &ldquo;skills not content&rdquo; agenda. Knowledge is the raw material of thinking; retrieval and spacing exist to build it. Critics of 21st-century-skills rhetoric (Rotherham &amp; Willingham, 2010) are right that generic skills divorced from domain knowledge do not transfer. The claim is <em>both, explicitly</em> — never either/or.</p>
+    </div>
+    <div class="action-box watch-for implementation-risk">
+      <span class="label">Watch for — struggle without support</span>
+      <p>Productive struggle has conditions: tasks at the edge of capability, scaffolds available, success eventually reached. Unsupported flailing teaches helplessness, and minimal-guidance discovery reliably fails for novices <span class="citation-note">(Kirschner et&nbsp;al., 2006)</span>. The skill is calibration, not abandonment.</p>
+    </div>
+    <div class="action-box watch-for implementation-risk">
+      <span class="label">Watch for — formation as indoctrination</span>
+      <p>Dannelse aims at <em>self-determination</em> — students who can examine values and direct their own lives. The moment formation becomes the transmission of approved opinions, it has become its opposite. The test: are students more able to disagree with you, articulately, than they were in September?</p>
+    </div>
+    <div class="action-box watch-for implementation-risk">
+      <span class="label">Watch for — initiative-itis</span>
+      <p>The single most reliable failure mode in the implementation literature: launching everything, stabilising nothing. If this booklet produces a ten-point plan for next term, it has failed. One practice, ninety days, then the next.</p>
+    </div>
+    <div class="action-box watch-for implementation-risk">
+      <span class="label">Watch for — teacher workload as collateral</span>
+      <p>Every practice here is chosen to redistribute rather than add work — but transitions cost energy, and a staff already saturated will quietly sabotage anything framed as &ldquo;more.&rdquo; Pay for new practices with subtractions: name what stops (a marking policy, a display audit, a meeting) when each habit starts.</p>
+    </div>
+    <div class="action-box watch-for implementation-risk">
+      <span class="label">Watch for — measuring the unmeasurable, ignoring the measurable</span>
+      <p>Two symmetric errors: reducing formation to a rubric score, and refusing to measure anything because formation is holistic. Silkeborg&rsquo;s unresolved questions show the cost of the second error. Measure fidelity, retrieval gains, and the Trivsel Gap; hold space for what resists numbers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ACTION PLAN ============================ -->
+<section class="article page" id="action-plan">
+  <p class="kicker"><span class="no">Section 13</span>From reading to action</p>
+  <h2>The Action Plan</h2>
+  <p class="deck">Three horizons. Each one complete in itself — and each one a foundation for the next.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <div class="flow">
+      <div class="step"><b>Tomorrow &middot; any teacher</b>Start one lesson with a 3-question cumulative retrieval quiz. Randomise one set of groups visibly. Say once, and mean it: &ldquo;if this feels hard, that is the learning working.&rdquo;</div>
+      <div class="step"><b>This term &middot; a teacher or team</b>Install one move from Article 6 with the personal 90-day blueprint. Run comment-only feedback with revision time on two assessments. Teach students the six principles directly and have them redesign their own revision.</div>
+      <div class="step"><b>This year &middot; a department or school</b>Convene an implementation team (Tools: first-meeting agenda). One practice through Explore&ndash;Prepare&ndash;Deliver&ndash;Sustain with fidelity checks. Measure your local Trivsel Gap. Pilot the formation frame in one course — TOK if you have it.</div>
+    </div>
+
+    <div class="checklist">
+      <h4>The reading-to-action checklist</h4>
+      <ul>
+        <li>I can state the ten-to-one finding and what it implies for my context</li>
+        <li>I have chosen ONE practice — and written down its active ingredients</li>
+        <li>I know what I will <em>stop</em> doing to pay for it</li>
+        <li>A colleague has agreed to observe me twice against a three-line checklist</li>
+        <li>I have a date in week 12 to review fidelity and evidence honestly</li>
+        <li>I have shared one article from this booklet with one person who disagrees with me</li>
+      </ul>
+    </div>
+
+    <div class="action-box next-step">
+      <span class="label">For schools ready to go further</span>
+      <p>The deeper pathway — expanding TOK hours or building an equivalent competency course, embedding the ten habits school-wide, and standing up professional learning communities on the Silkeborg model — is a two-to-four-year programme, not a term&rsquo;s initiative. Sequence it the way the blueprint sequences everything: one stable practice at a time, fidelity before scale, and a written evaluation plan from day one (EEF, 2024; Fixsen et&nbsp;al., 2005).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ OPEN QUESTIONS ============================ -->
+<section class="article page" id="archive">
+  <p class="kicker"><span class="no">Section 14</span>Intellectual honesty</p>
+  <h2>Open Questions</h2>
+  <p class="deck">A serious argument names what it does not yet know. These are the places where the evidence behind this briefing is thinnest — and where careful schools can help close the gap.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <ul>
+      <li><strong>Assessing formation.</strong> No framework — international or Danish — has yet produced a valid, reliable way to assess competencies and character formation at the student level. Schools should collect process evidence and triangulate, while resisting the pretence of precision.</li>
+      <li><strong>The 150-hour package.</strong> Each component of the expanded-TOK design rests on strong evidence; the package as a whole is an untested combination. Any school adopting it should run it as a measured pilot, not a settled answer.</li>
+      <li><strong>AI and learning.</strong> Most claims about AI&rsquo;s effects on learning are mechanistic extrapolations from the science of struggle and attention, not measured outcomes. Longitudinal comparisons of AI-permitted versus struggle-protected task designs are urgently needed.</li>
+      <li><strong>The Trivsel Gap over time.</strong> The gap is well documented (Qvortrup &amp; Lykkegaard, 2023); intervention effects beyond single-semester reports are not. The dropout-as-progressive-disengagement model remains a working hypothesis.</li>
+      <li><strong>The mere-presence effect.</strong> The finding that a visible smartphone drains cognitive capacity (Ward et&nbsp;al., 2017) is striking but rests on a narrow replication base. Treat device policy as prudent risk management, not settled science.</li>
+    </ul>
+    <div class="action-box next-step">
+      <span class="label">Next step</span>
+      <p>Whatever you implement, measure it honestly enough that your school&rsquo;s experience becomes evidence — fidelity first, outcomes second, and a written record either way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SOURCES ============================ -->
+<section class="article page" id="sources">
+  <p class="kicker"><span class="no">Section 15</span>The works behind the claims</p>
+  <h2>References</h2>
+  <p class="deck">Citations follow author&ndash;date style. Peer-reviewed studies and meta-analyses carry the argument; practitioner and video sources are included where quoted, and weighed accordingly.</p>
+  <hr class="article-rule">
+  <div class="body">
+    <h3>Research sources</h3>
+    <ul class="small">
+      <li>Abrami, P.&nbsp;C., et&nbsp;al. (2008). Instructional interventions affecting critical thinking skills and dispositions: A stage&nbsp;1 meta-analysis. <em>Review of Educational Research, 78</em>(4), 1102&ndash;1134.</li>
+      <li>Agarwal, P.&nbsp;K., Bain, P.&nbsp;M., &amp; Chamberlain, R.&nbsp;W. (2012). The value of applied research: Retrieval practice improves classroom learning. <em>Educational Psychology Review, 24</em>(3), 437&ndash;448.</li>
+      <li>Alexander, J.&nbsp;J., &amp; Sandahl, I. (2016). <em>The Danish way of parenting.</em> TarcherPerigee.</li>
+      <li>Andrade, H. (2019). A critical review of research on student self-assessment. <em>Frontiers in Education, 4</em>, 87.</li>
+      <li>Bandura, A. (1997). <em>Self-efficacy: The exercise of control.</em> W.&nbsp;H. Freeman.</li>
+      <li>Bjork, R.&nbsp;A., &amp; Bjork, E.&nbsp;L. (2011). Making things hard on yourself, but in a good way. In <em>Psychology and the real world.</em> Worth.</li>
+      <li>Brynjolfsson, E., Li, D., &amp; Raymond, L. (2023). <em>Generative AI at work</em> (NBER Working Paper 31161).</li>
+      <li>Butler, R. (1988). Enhancing and undermining intrinsic motivation: The effects of task-involving and ego-involving evaluation. <em>British Journal of Educational Psychology, 58</em>, 1&ndash;14.</li>
+      <li>Care, E., Kim, H., &amp; Vista, A. (2018). <em>Education system alignment for 21st century skills.</em> Brookings.</li>
+      <li>Cepeda, N.&nbsp;J., et&nbsp;al. (2006). Distributed practice in verbal recall tasks. <em>Review of General Psychology, 10</em>(4), 354&ndash;380.</li>
+      <li>Cowan, N. (2001). The magical number 4 in short-term memory. <em>Behavioral and Brain Sciences, 24</em>(1), 87&ndash;114.</li>
+      <li>Cred&eacute;, M., Tynan, M.&nbsp;C., &amp; Harms, P.&nbsp;D. (2017). Much ado about grit. <em>Journal of Personality and Social Psychology, 113</em>(3), 492&ndash;511.</li>
+      <li>Craik, F.&nbsp;I.&nbsp;M., &amp; Tulving, E. (1975). Depth of processing and the retention of words in episodic memory. <em>JEP: General, 104</em>(3), 268&ndash;294.</li>
+      <li>Crum, A.&nbsp;J., Salovey, P., &amp; Achor, S. (2013). Rethinking stress: The role of mindsets in determining the stress response. <em>JPSP, 104</em>(4), 716&ndash;733.</li>
+      <li>Deci, E.&nbsp;L., &amp; Ryan, R.&nbsp;M. (2000). The &ldquo;what&rdquo; and &ldquo;why&rdquo; of goal pursuits. <em>Psychological Inquiry, 11</em>(4), 227&ndash;268.</li>
+      <li>Deslauriers, L., et&nbsp;al. (2019). Measuring actual learning versus feeling of learning. <em>PNAS, 116</em>(39), 19251&ndash;19257.</li>
+      <li>Dunlosky, J., et&nbsp;al. (2013). Improving students&rsquo; learning with effective learning techniques. <em>Psychological Science in the Public Interest, 14</em>(1), 4&ndash;58.</li>
+      <li>Education Endowment Foundation. (2024). <em>A school&rsquo;s guide to implementation.</em> EEF.</li>
+      <li>Education Endowment Foundation. (2025). <em>Metacognition and self-regulated learning: Guidance report</em> (2nd&nbsp;ed.). EEF.</li>
+      <li>Fiorella, L., &amp; Mayer, R.&nbsp;E. (2013). The relative benefits of learning by teaching and teaching expectancy. <em>Contemporary Educational Psychology, 38</em>(4), 281&ndash;288.</li>
+      <li>Fixsen, D.&nbsp;L., et&nbsp;al. (2005). <em>Implementation research: A synthesis of the literature.</em> NIRN.</li>
+      <li>Freeman, S., et&nbsp;al. (2014). Active learning increases student performance in science, engineering, and mathematics. <em>PNAS, 111</em>(23), 8410&ndash;8415.</li>
+      <li>Gallup. (2025). <em>Teachers who use AI weekly</em> (survey report).</li>
+      <li>Graham, S., et&nbsp;al. (2016). <em>Teaching secondary students to write effectively</em> (WWC practice guide). IES.</li>
+      <li>Hattie, J., &amp; Timperley, H. (2007). The power of feedback. <em>Review of Educational Research, 77</em>(1), 81&ndash;112.</li>
+      <li>Hillman, C.&nbsp;H., Erickson, K.&nbsp;I., &amp; Kramer, A.&nbsp;F. (2008). Be smart, exercise your heart. <em>Nature Reviews Neuroscience, 9</em>(1), 58&ndash;65.</li>
+      <li>Kapur, M. (2016). Examining productive failure, productive success, and learning from errors. <em>Learning and Instruction, 43</em>, 79&ndash;84.</li>
+      <li>Kirschner, P.&nbsp;A., Sweller, J., &amp; Clark, R.&nbsp;E. (2006). Why minimal guidance during instruction does not work. <em>Educational Psychologist, 41</em>(2), 75&ndash;86.</li>
+      <li>Klafki, W. (2001). <em>Dannelsesteori og didaktik: Nye studier.</em> Klim.</li>
+      <li>Knowles, M.&nbsp;S. (1980). <em>The modern practice of adult education.</em> Cambridge Adult Education.</li>
+      <li>Lazarus, R.&nbsp;S., &amp; Folkman, S. (1984). <em>Stress, appraisal, and coping.</em> Springer.</li>
+      <li>Liljedahl, P. (2020). <em>Building thinking classrooms in mathematics.</em> Corwin.</li>
+      <li>Lim, J., &amp; Dinges, D.&nbsp;F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. <em>Psychological Bulletin, 136</em>(3), 375&ndash;389.</li>
+      <li>Mueller, P.&nbsp;A., &amp; Oppenheimer, D.&nbsp;M. (2014). The pen is mightier than the keyboard. <em>Psychological Science, 25</em>(6), 1159&ndash;1168.</li>
+      <li>Oyserman, D., Bybee, D., &amp; Terry, K. (2006). Possible selves and academic outcomes. <em>JPSP, 91</em>(1), 188&ndash;204.</li>
+      <li>Panadero, E., Jonsson, A., &amp; Botella, J. (2017). Effects of self-assessment on self-regulated learning and self-efficacy. <em>Educational Research Review, 22</em>, 74&ndash;98.</li>
+      <li>NetworkChuck. (2026, March 11). <em>I almost quit YouTube&hellip;</em> [Video]. YouTube.</li>
+      <li>Qvortrup, A., &amp; Lykkegaard, E. (2023). <em>Faglig trivsel &mdash; Ungdomsuddannelserne under LUP.</em> Akademisk Forlag.</li>
+      <li>Qvortrup, A., &amp; Lykkegaard, E. (2024). <em>TrivselsLUP 2024.</em> Center for Gymnasie- og Erhvervsuddannelsesforskning, SDU.</li>
+      <li>Qvortrup, A., &amp; Qvortrup, L. (2018). Inclusion: Dimensions of inclusion in education. <em>International Journal of Inclusive Education, 22</em>(7), 803&ndash;817.</li>
+      <li>Qvortrup, A., &amp; Wiberg, M. (Eds.). (2017). <em>Dealing with conceptualisations of learning.</em> Sense.</li>
+      <li>Ranganathan, A., &amp; Ye, X.&nbsp;M. (2026). AI doesn&rsquo;t reduce work — it intensifies it. <em>Harvard Business Review.</em></li>
+      <li>Roediger, H.&nbsp;L., &amp; Karpicke, J.&nbsp;D. (2006). Test-enhanced learning. <em>Psychological Science, 17</em>(3), 249&ndash;255.</li>
+      <li>Rohrer, D., &amp; Taylor, K. (2007). The shuffling of mathematics problems improves learning. <em>Instructional Science, 35</em>(6), 481&ndash;498.</li>
+      <li>Rosenshine, B. (2012). Principles of instruction. <em>American Educator, 36</em>(1), 12&ndash;19.</li>
+      <li>Rotherham, A.&nbsp;J., &amp; Willingham, D.&nbsp;T. (2010). &ldquo;21st-century&rdquo; skills: Not new, but a worthy challenge. <em>American Educator, 34</em>(1), 17&ndash;20.</li>
+      <li>Sisk, V.&nbsp;F., et&nbsp;al. (2018). To what extent and under what circumstances are growth mind-sets important to academic achievement? <em>Psychological Science, 29</em>(4), 549&ndash;571.</li>
+      <li>Sung, J. (2026, April). <em>Outlearn: Metacognition</em> [Video]. YouTube.</li>
+      <li>Sweller, J., Ayres, P., &amp; Kalyuga, S. (2011). <em>Cognitive load theory.</em> Springer.</li>
+      <li>Van der Meer, A.&nbsp;L.&nbsp;H., &amp; Van der Weel, F.&nbsp;R. (2017). Only three fingers write, but the whole brain works. <em>Frontiers in Psychology, 8</em>, 706.</li>
+      <li>Veenman, M.&nbsp;V.&nbsp;J., et&nbsp;al. (2006). Metacognition and learning. <em>Metacognition and Learning, 1</em>(1), 3&ndash;14.</li>
+      <li>Ward, A.&nbsp;F., et&nbsp;al. (2017). Brain drain: The mere presence of one&rsquo;s own smartphone reduces available cognitive capacity. <em>JACR, 2</em>(2), 140&ndash;154.</li>
+      <li>Wineburg, S., et&nbsp;al. (2016). <em>Evaluating information: The cornerstone of civic online reasoning.</em> Stanford Digital Repository.</li>
+      <li>Wineburg, S., &amp; McGrew, S. (2019). Lateral reading and the nature of expertise. <em>Teachers College Record, 121</em>(11), 1&ndash;40.</li>
+      <li>Yale Budget Lab. (2026). <em>Evaluating the impact of AI on the labor market.</em></li>
+      <li>Zimmerman, B.&nbsp;J. (2002). Becoming a self-regulated learner. <em>Theory into Practice, 41</em>(2), 64&ndash;70.</li>
+    </ul>
+
+    <h3>Institutional documents</h3>
+    <p class="small">Danish Ministry of Education. (2014). <em>Improving the public school — Overview of the reform of standards in the Danish public school (Folkeskole).</em> &nbsp;&middot;&nbsp; International Baccalaureate Organization. (2015). <em>Approaches to teaching and learning in the Diploma Programme.</em> &nbsp;&middot;&nbsp; Silkeborg Gymnasium. (2024&ndash;2025). <em>M&aring;l og strategi</em> [Strategy papers]. &nbsp;&middot;&nbsp; Quoted. (2025, April 23). <em>A reason why you should study hard by Richard Feynman</em> [Video]. YouTube.</p>
+
+    <p class="small">A note on evidence: quantitative claims in this briefing are reported as stated in the cited sources, including effect sizes and their published caveats. Where a claim is a synthesis or remains contested, the surrounding text says so.</p>
+  </div>
+</section>
+
+<!-- ============================ FINALE ============================ -->
+<section class="article page finale" id="finale">
+  <p class="kicker"><span class="no">Closing</span>Final call to action</p>
+  <h2>Start Before You Feel Ready</h2>
+  <hr class="article-rule">
+  <div class="body narrow">
+    <p class="lede">Richard Feynman, asked whether an ordinary person could learn to imagine what he imagined, answered without hesitation: &ldquo;Of course. I was an ordinary person who studied hard. There&rsquo;s no miracle people&rdquo; <span class="citation-note">(Quoted., 2025)</span>. That sentence is the whole booklet in miniature. Competence is not conjured; it is built — by explicit teaching, effortful practice, honest feedback, and time. The same is true of schools.</p>
+    <p>You now hold an argument with three load-bearing facts: explicit instruction beats immersion ten to one; the conditions of deep learning are known, free, and largely unused; and a national system plus a working school demonstrate that formation can be institutional, not aspirational. You also hold the counterweight: every predictable failure mode, written down in advance.</p>
+    <p>What remains is the part no booklet can do. Choose one practice. Convene one meeting. Run one ninety-day cycle. Measure honestly, keep what survives contact with your students, and then — only then — add the next piece. The bamboo grows underground for a long time. Water it anyway.</p>
+    <p><strong>The evidence is decisive. The tools are on these pages. The question is what you will do about it.</strong></p>
+    <p class="small">Share this booklet with one colleague, one leader, and one skeptic. Then open your calendar.</p>
+  </div>
+</section>
+
+</main>
+
+<button id="to-top" class="screen-only" aria-label="Back to top">&uarr;</button>
+<button id="pager-prev" class="pager-btn screen-only" type="button" aria-label="Previous page">&#8249;</button>
+<button id="pager-next" class="pager-btn screen-only" type="button" aria-label="Next page">&#8250;</button>
+<div id="page-indicator" class="page-indicator screen-only" aria-live="polite">1 / 20</div>
+<footer class="page small center">
+  <p>The Formation Imperative &middot; Edition 1 &middot; June 2026</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

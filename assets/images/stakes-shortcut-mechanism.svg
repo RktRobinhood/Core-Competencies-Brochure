@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Diagram of three skills — reading, evaluating, writing — each with a long path through productive difficulty and a dotted AI shortcut that skips the zone where learning happens">
+  <rect width="1200" height="560" fill="#fbf9f5"/>
+
+  <!-- learning zone band -->
+  <rect x="330" y="40" width="540" height="440" rx="10" fill="#f5eeda" stroke="#9a7325" stroke-dasharray="7 6" stroke-width="2"/>
+  <text x="600" y="74" text-anchor="middle" fill="#9a7325" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" letter-spacing="1">THE ZONE OF PRODUCTIVE DIFFICULTY — WHERE THE LEARNING HAPPENS</text>
+
+  <!-- row template: y centers 160, 290, 420 -->
+  <g>
+    <!-- ROW 1: READING -->
+    <text x="60" y="120" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#1d2733">Deep reading</text>
+    <rect x="60" y="138" width="150" height="44" rx="22" fill="#14505c"/>
+    <text x="135" y="166" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#fff">the text</text>
+    <path d="M210 160 C 330 110, 420 215, 520 160 S 740 110, 870 160" fill="none" stroke="#14505c" stroke-width="5" stroke-linecap="round"/>
+    <text x="600" y="205" text-anchor="middle" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#44515f">inference &#183; interpretation &#183; sustained engagement</text>
+    <rect x="880" y="138" width="240" height="44" rx="22" fill="#3e6b4f"/>
+    <text x="1000" y="166" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#fff">comprehension capacity</text>
+    <path d="M210 145 Q 600 30 880 145" fill="none" stroke="#b6491c" stroke-width="4" stroke-dasharray="9 8"/>
+    <text x="600" y="48" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#8a2d2d" letter-spacing="1">AI SUMMARY — SKIPS THE ZONE</text>
+  </g>
+
+  <g>
+    <!-- ROW 2: EVALUATING -->
+    <text x="60" y="252" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#1d2733">Evaluating sources</text>
+    <rect x="60" y="268" width="150" height="44" rx="22" fill="#14505c"/>
+    <text x="135" y="296" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#fff">the claim</text>
+    <path d="M210 290 C 330 240, 420 345, 520 290 S 740 240, 870 290" fill="none" stroke="#14505c" stroke-width="5" stroke-linecap="round"/>
+    <text x="600" y="335" text-anchor="middle" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#44515f">lateral reading &#183; checking credentials &#183; weighing evidence</text>
+    <rect x="880" y="268" width="240" height="44" rx="22" fill="#3e6b4f"/>
+    <text x="1000" y="296" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#fff">independent judgment</text>
+    <path d="M210 275 Q 600 225 880 275" fill="none" stroke="#b6491c" stroke-width="4" stroke-dasharray="9 8"/>
+    <text x="600" y="246" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#8a2d2d" letter-spacing="1">TRUSTING THE INTERFACE</text>
+  </g>
+
+  <g>
+    <!-- ROW 3: WRITING -->
+    <text x="60" y="382" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#1d2733">Writing</text>
+    <rect x="60" y="398" width="150" height="44" rx="22" fill="#14505c"/>
+    <text x="135" y="426" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#fff">the idea</text>
+    <path d="M210 420 C 330 370, 420 475, 520 420 S 740 370, 870 420" fill="none" stroke="#14505c" stroke-width="5" stroke-linecap="round"/>
+    <text x="600" y="465" text-anchor="middle" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#44515f">drafting &#183; failing &#183; revising &#183; discovering what you think</text>
+    <rect x="880" y="398" width="240" height="44" rx="22" fill="#3e6b4f"/>
+    <text x="1000" y="426" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#fff">a mind that can compose</text>
+    <path d="M210 405 Q 600 355 880 405" fill="none" stroke="#b6491c" stroke-width="4" stroke-dasharray="9 8"/>
+    <text x="600" y="376" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#8a2d2d" letter-spacing="1">GENERATED DRAFT</text>
+  </g>
+
+  <text x="600" y="530" text-anchor="middle" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#44515f">The shortcut delivers the product and skips the process — but the process was the point. Conceptual diagram (Ch-03 series).</text>
+</svg>

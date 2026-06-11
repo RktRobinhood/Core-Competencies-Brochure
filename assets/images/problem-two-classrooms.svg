@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-label="Diagram contrasting an exposure classroom (rows facing a board, effect size 0.09) with a designed thinking classroom (standing groups at whiteboards, effect size 0.94)">
+  <rect width="1200" height="540" fill="#fbf9f5"/>
+
+  <!-- LEFT PANEL: exposure -->
+  <rect x="30" y="30" width="555" height="480" rx="8" fill="#f1ece3"/>
+  <text x="60" y="80" fill="#8a2d2d" font-weight="700" font-size="13" font-family="Helvetica, Arial, sans-serif" letter-spacing="2">THE IMPLICIT CONTRACT</text>
+  <text x="60" y="116" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#1d2733">Exposure: content in, thinking assumed</text>
+
+  <!-- board -->
+  <rect x="120" y="150" width="380" height="16" rx="4" fill="#44515f"/>
+  <!-- rows of seated students (dots + desks) -->
+  <g fill="#9aa6b1">
+    <g transform="translate(0,0)">
+      <circle cx="160" cy="225" r="13"/><circle cx="250" cy="225" r="13"/><circle cx="340" cy="225" r="13"/><circle cx="430" cy="225" r="13"/>
+      <circle cx="160" cy="295" r="13"/><circle cx="250" cy="295" r="13"/><circle cx="340" cy="295" r="13"/><circle cx="430" cy="295" r="13"/>
+      <circle cx="160" cy="365" r="13"/><circle cx="250" cy="365" r="13"/><circle cx="340" cy="365" r="13"/><circle cx="430" cy="365" r="13"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#c9c1b2" stroke-width="4">
+    <line x1="135" y1="248" x2="455" y2="248"/>
+    <line x1="135" y1="318" x2="455" y2="318"/>
+    <line x1="135" y1="388" x2="455" y2="388"/>
+  </g>
+  <text x="60" y="448" fill="#8a2d2d" font-weight="700" font-size="44" font-family="Georgia, serif">d = 0.09</text>
+  <text x="60" y="478" font-weight="600" font-size="15" font-family="Helvetica, Arial, sans-serif" fill="#44515f">Critical-thinking gain without explicit instruction</text>
+
+  <!-- RIGHT PANEL: design -->
+  <rect x="615" y="30" width="555" height="480" rx="8" fill="#e3edee"/>
+  <text x="645" y="80" fill="#14505c" font-weight="700" font-size="13" font-family="Helvetica, Arial, sans-serif" letter-spacing="2">INTENTIONAL DESIGN</text>
+  <text x="645" y="116" font-weight="700" font-size="22" font-family="Georgia, serif" fill="#1d2733">Design: thinking as the default activity</text>
+
+  <!-- vertical whiteboards on three walls -->
+  <g fill="#ffffff" stroke="#14505c" stroke-width="3">
+    <rect x="660" y="150" width="130" height="80" rx="4"/>
+    <rect x="830" y="150" width="130" height="80" rx="4"/>
+    <rect x="1000" y="150" width="130" height="80" rx="4"/>
+  </g>
+  <g stroke="#b6491c" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M675 195 q22 -22 44 0 t44 0"/>
+    <path d="M845 175 l30 40 l25 -28 l30 34"/>
+    <path d="M1015 180 h100 M1015 200 h74"/>
+  </g>
+  <!-- standing groups of three -->
+  <g fill="#14505c">
+    <circle cx="700" cy="280" r="13"/><circle cx="730" cy="268" r="13"/><circle cx="760" cy="282" r="13"/>
+    <circle cx="870" cy="280" r="13"/><circle cx="900" cy="268" r="13"/><circle cx="930" cy="282" r="13"/>
+    <circle cx="1040" cy="280" r="13"/><circle cx="1070" cy="268" r="13"/><circle cx="1100" cy="282" r="13"/>
+  </g>
+  <g fill="#3e6b4f">
+    <circle cx="780" cy="380" r="13"/><circle cx="810" cy="368" r="13"/><circle cx="840" cy="382" r="13"/>
+    <circle cx="960" cy="380" r="13"/><circle cx="990" cy="368" r="13"/><circle cx="1020" cy="382" r="13"/>
+  </g>
+  <text x="660" y="345" font-weight="600" font-size="15" font-family="Helvetica, Arial, sans-serif" fill="#44515f">Visibly random groups of three &#183; standing &#183; erasable surfaces</text>
+  <text x="645" y="448" fill="#14505c" font-weight="700" font-size="44" font-family="Georgia, serif">d = 0.94</text>
+  <text x="645" y="478" font-weight="600" font-size="15" font-family="Helvetica, Arial, sans-serif" fill="#44515f">Critical-thinking gain with explicit instruction</text>
+
+  <!-- center arrow -->
+  <g>
+    <circle cx="600" cy="270" r="34" fill="#b6491c"/>
+    <path d="M586 270 h22 m-8 -9 l9 9 l-9 9" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="600" y="530" text-anchor="middle" font-weight="600" font-size="15" font-family="Helvetica, Arial, sans-serif" fill="#44515f">Conceptual diagram. Effect sizes: Abrami et al. (2008) meta-analysis.</text>
+</svg>

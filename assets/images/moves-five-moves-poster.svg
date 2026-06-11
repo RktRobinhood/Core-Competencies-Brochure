@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 860" role="img" aria-label="Poster of the five classroom moves with their evidence and a one-line script for each">
+  <rect width="1100" height="860" fill="#fbf9f5"/>
+  <rect width="1100" height="84" fill="#14505c"/>
+  <text x="44" y="54" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#fbf9f5">Five Moves That Change a Classroom</text>
+  <text x="1056" y="54" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e8c987">IF YOU CHANGE ONLY FIVE THINGS</text>
+
+  <!-- bands: y = 112 + i*146, h=130 -->
+  <g>
+    <rect x="36" y="112" width="1028" height="130" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <rect x="36" y="112" width="92" height="130" rx="8" fill="#14505c"/>
+    <text x="82" y="192" text-anchor="middle" font-weight="700" font-size="40" font-family="Georgia, serif" fill="#fff">1</text>
+    <text x="156" y="156" font-weight="700" font-size="23" font-family="Georgia, serif" fill="#14505c">Random groups, vertical surfaces</text>
+    <text x="156" y="184" font-weight="600" font-size="13" font-family="Helvetica, Arial, sans-serif" fill="#9a7325">EVIDENCE: hierarchies break in ~6 weeks; engagement runs an hour &#183; Liljedahl (2014; 2020)</text>
+    <text x="156" y="218" font-style="italic" font-weight="600" font-size="15.5" font-family="Georgia, serif" fill="#1d2733">&#8220;New cards, new groups, boards up — same as every day.&#8221;</text>
+  </g>
+  <g>
+    <rect x="36" y="258" width="1028" height="130" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <rect x="36" y="258" width="92" height="130" rx="8" fill="#3e6b4f"/>
+    <text x="82" y="338" text-anchor="middle" font-weight="700" font-size="40" font-family="Georgia, serif" fill="#fff">2</text>
+    <text x="156" y="302" font-weight="700" font-size="23" font-family="Georgia, serif" fill="#14505c">Check everyone, not volunteers</text>
+    <text x="156" y="330" font-weight="600" font-size="13" font-family="Helvetica, Arial, sans-serif" fill="#9a7325">EVIDENCE: ~4-chunk working memory; 80% success before independence &#183; Rosenshine (2012); Freeman et al. (2014)</text>
+    <text x="156" y="364" font-style="italic" font-weight="600" font-size="15.5" font-family="Georgia, serif" fill="#1d2733">&#8220;Thirty seconds with your partner — then I&#8217;m drawing a name.&#8221;</text>
+  </g>
+  <g>
+    <rect x="36" y="404" width="1028" height="130" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <rect x="36" y="404" width="92" height="130" rx="8" fill="#b6491c"/>
+    <text x="82" y="484" text-anchor="middle" font-weight="700" font-size="40" font-family="Georgia, serif" fill="#fff">3</text>
+    <text x="156" y="448" font-weight="700" font-size="23" font-family="Georgia, serif" fill="#14505c">Process feedback, then time to use it</text>
+    <text x="156" y="476" font-weight="600" font-size="13" font-family="Helvetica, Arial, sans-serif" fill="#9a7325">EVIDENCE: grades make students ignore comments; process feedback transfers &#183; Hattie &amp; Timperley (2007); Butler (1988)</text>
+    <text x="156" y="510" font-style="italic" font-weight="600" font-size="15.5" font-family="Georgia, serif" fill="#1d2733">&#8220;Two comments, no grade — the first ten minutes today are for revision.&#8221;</text>
+  </g>
+  <g>
+    <rect x="36" y="550" width="1028" height="130" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <rect x="36" y="550" width="92" height="130" rx="8" fill="#9a7325"/>
+    <text x="82" y="630" text-anchor="middle" font-weight="700" font-size="40" font-family="Georgia, serif" fill="#fff">4</text>
+    <text x="156" y="594" font-weight="700" font-size="23" font-family="Georgia, serif" fill="#14505c">Model, practise, reflect</text>
+    <text x="156" y="622" font-weight="600" font-size="13" font-family="Helvetica, Arial, sans-serif" fill="#9a7325">EVIDENCE: strongest WWC rating for writing — explicit strategy instruction &#183; Graham et al. (2016)</text>
+    <text x="156" y="656" font-style="italic" font-weight="600" font-size="15.5" font-family="Georgia, serif" fill="#1d2733">&#8220;Watch me think this through aloud — including the parts I get wrong.&#8221;</text>
+  </g>
+  <g>
+    <rect x="36" y="696" width="1028" height="130" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <rect x="36" y="696" width="92" height="130" rx="8" fill="#1d2733"/>
+    <text x="82" y="776" text-anchor="middle" font-weight="700" font-size="40" font-family="Georgia, serif" fill="#fff">5</text>
+    <text x="156" y="740" font-weight="700" font-size="23" font-family="Georgia, serif" fill="#14505c">Structured reflection as routine</text>
+    <text x="156" y="768" font-weight="600" font-size="13" font-family="Helvetica, Arial, sans-serif" fill="#9a7325">EVIDENCE: self-assessment + revision &#8594; d up to .65 (SRL), .73 (self-efficacy) &#183; Panadero et al. (2017); Zimmerman (2002)</text>
+    <text x="156" y="802" font-style="italic" font-weight="600" font-size="15.5" font-family="Georgia, serif" fill="#1d2733">&#8220;Two minutes: I used to think&#8230; now I think&#8230; — dated, kept.&#8221;</text>
+  </g>
+</svg>

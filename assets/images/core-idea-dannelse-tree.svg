@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" role="img" aria-label="A tree representing dannelse: roots labelled self-esteem and values, trunk labelled self-determination, five branches for the five dimensions of formation, and fruit labelled participation and solidarity">
+  <rect width="1100" height="760" fill="#fbf9f5"/>
+
+  <!-- ground -->
+  <path d="M80 560 Q 550 520 1020 560 L 1020 564 Q 550 526 80 564 Z" fill="#9a7325" opacity=".5"/>
+
+  <!-- roots -->
+  <g stroke="#6e5a2a" stroke-width="10" fill="none" stroke-linecap="round">
+    <path d="M550 560 q-30 60 -110 90"/>
+    <path d="M550 560 q-10 70 -40 120"/>
+    <path d="M550 560 q20 70 60 115"/>
+    <path d="M550 560 q40 55 130 85"/>
+  </g>
+  <text x="550" y="700" text-anchor="middle" font-weight="700" font-size="24" font-family="Georgia, serif" fill="#1d2733">Self-esteem &#183; values &#183; sense of self</text>
+  <text x="550" y="724" text-anchor="middle" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#44515f">the roots — how you regard yourself, independent of performance</text>
+
+  <!-- trunk -->
+  <path d="M520 560 C 525 460, 520 420, 535 350 L 565 350 C 580 420, 575 460, 580 560 Z" fill="#6e5a2a"/>
+  <rect x="430" y="430" width="240" height="40" rx="20" fill="#fbf9f5" stroke="#6e5a2a" stroke-width="2"/>
+  <text x="550" y="456" text-anchor="middle" fill="#6e5a2a" font-weight="700" font-size="20" font-family="Georgia, serif">Self-determination</text>
+
+  <!-- canopy: five branch clusters -->
+  <g stroke="#6e5a2a" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M548 360 Q 380 300 250 250"/>
+    <path d="M548 355 Q 460 240 400 150"/>
+    <path d="M550 350 Q 550 220 550 130"/>
+    <path d="M552 355 Q 640 240 700 150"/>
+    <path d="M552 360 Q 720 300 850 250"/>
+  </g>
+  <g>
+    <circle cx="225" cy="235" r="80" fill="#3e6b4f"/>
+    <circle cx="390" cy="125" r="80" fill="#14505c"/>
+    <circle cx="550" cy="100" r="84" fill="#3e6b4f"/>
+    <circle cx="710" cy="125" r="80" fill="#14505c"/>
+    <circle cx="875" cy="235" r="80" fill="#3e6b4f"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle">
+    <text x="225" y="228" fill="#fff" font-weight="700" font-size="20" font-family="Georgia, serif">Self</text>
+    <text x="225" y="252" fill="#dce8df" font-weight="500" font-size="13.5" font-family="Helvetica, Arial, sans-serif">who am I becoming?</text>
+    <text x="390" y="118" fill="#fff" font-weight="700" font-size="20" font-family="Georgia, serif">Social</text>
+    <text x="390" y="142" fill="#cfdedf" font-weight="500" font-size="13.5" font-family="Helvetica, Arial, sans-serif">living well with others</text>
+    <text x="550" y="92" fill="#fff" font-weight="700" font-size="20" font-family="Georgia, serif">Democratic</text>
+    <text x="550" y="116" fill="#dce8df" font-weight="500" font-size="13.5" font-family="Helvetica, Arial, sans-serif">rights, duties, voice</text>
+    <text x="710" y="118" fill="#fff" font-weight="700" font-size="20" font-family="Georgia, serif">Cultural</text>
+    <text x="710" y="142" fill="#cfdedf" font-weight="500" font-size="13.5" font-family="Helvetica, Arial, sans-serif">heritage &amp; contribution</text>
+    <text x="875" y="228" fill="#fff" font-weight="700" font-size="20" font-family="Georgia, serif">Critical</text>
+    <text x="875" y="252" fill="#dce8df" font-weight="500" font-size="13.5" font-family="Helvetica, Arial, sans-serif">independent judgment</text>
+  </g>
+
+  <!-- fruit -->
+  <g>
+    <circle cx="320" cy="330" r="17" fill="#b6491c"/>
+    <circle cx="790" cy="330" r="17" fill="#b6491c"/>
+  </g>
+  <text x="320" y="372" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#b6491c">participation</text>
+  <text x="790" y="372" text-anchor="middle" font-weight="700" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#b6491c">solidarity</text>
+
+  <text x="550" y="748" text-anchor="middle" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#44515f">Dannelse: formation of the whole person (Klafki, 2001; von Oettingen, 2018). Roots before foliage — the Danish distinction between self-esteem and self-confidence.</text>
+</svg>

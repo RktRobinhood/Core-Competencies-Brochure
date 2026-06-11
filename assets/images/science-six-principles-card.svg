@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-label="Reference card of the six learning-science principles with their key statistics and one classroom move each">
+  <rect width="1200" height="780" fill="#fbf9f5"/>
+  <rect width="1200" height="86" fill="#14505c"/>
+  <text x="48" y="55" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#fbf9f5">Six Principles Every Educator Must Know</text>
+  <text x="1152" y="55" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e8c987">THE FORMATION IMPERATIVE &#183; REFERENCE CARD</text>
+
+  <!-- tiles: 3 cols x 2 rows -->
+  <!-- col x: 36, 424, 812 ; w 352 ; row y: 116, 444 ; h 300 -->
+  <g>
+    <rect x="36" y="116" width="352" height="300" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <text x="60" y="166" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">1</text><text x="92" y="166" font-weight="700" font-size="21" font-family="Georgia, serif" fill="#14505c">Depth beats time</text>
+    <text x="60" y="226" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">3&#215; recall</text>
+    <text x="60" y="252" font-weight="600" font-size="12.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">semantic vs. surface processing, same study time</text>
+    <text x="60" y="300" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Move: replace re-reading with explain-</text>
+    <text x="60" y="320" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">to-a-partner and self-generated examples.</text>
+    <text x="60" y="392" font-weight="500" font-size="12" font-family="Helvetica, Arial, sans-serif" fill="#767f89">Craik &amp; Tulving (1975)</text>
+  </g>
+  <g>
+    <rect x="424" y="116" width="352" height="300" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <text x="448" y="166" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">2</text><text x="480" y="166" font-weight="700" font-size="21" font-family="Georgia, serif" fill="#14505c">Retrieval, daily</text>
+    <text x="448" y="226" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">80% vs 36%</text>
+    <text x="448" y="252" font-weight="600" font-size="12.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">one-week retention: self-quizzing vs. re-reading</text>
+    <text x="448" y="300" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Move: open every lesson with 3 cumulative</text>
+    <text x="448" y="320" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">questions — no grades, self-marked.</text>
+    <text x="448" y="392" font-weight="500" font-size="12" font-family="Helvetica, Arial, sans-serif" fill="#767f89">Roediger &amp; Karpicke (2006); Agarwal et al. (2012)</text>
+  </g>
+  <g>
+    <rect x="812" y="116" width="352" height="300" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <text x="836" y="166" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">3</text><text x="868" y="166" font-weight="700" font-size="21" font-family="Georgia, serif" fill="#14505c">Space it out</text>
+    <text x="836" y="226" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">259 / 271</text>
+    <text x="836" y="252" font-weight="600" font-size="12.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">comparisons where spacing beat cramming</text>
+    <text x="836" y="300" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Move: spiral old topics into homework;</text>
+    <text x="836" y="320" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">mix problem types (interleave).</text>
+    <text x="836" y="392" font-weight="500" font-size="12" font-family="Helvetica, Arial, sans-serif" fill="#767f89">Cepeda et al. (2006); Rohrer &amp; Taylor (2007)</text>
+  </g>
+  <g>
+    <rect x="36" y="444" width="352" height="300" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <text x="60" y="494" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">4</text><text x="92" y="494" font-weight="700" font-size="21" font-family="Georgia, serif" fill="#14505c">Respect working memory</text>
+    <text x="60" y="554" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">~4 items</text>
+    <text x="60" y="580" font-weight="600" font-size="12.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">the hard limit of conscious processing</text>
+    <text x="60" y="628" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Move: worked examples first; small steps;</text>
+    <text x="60" y="648" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">strip visual clutter; fade support with skill.</text>
+    <text x="60" y="720" font-weight="500" font-size="12" font-family="Helvetica, Arial, sans-serif" fill="#767f89">Cowan (2001); Kirschner, Sweller &amp; Clark (2006)</text>
+  </g>
+  <g>
+    <rect x="424" y="444" width="352" height="300" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <text x="448" y="494" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">5</text><text x="480" y="494" font-weight="700" font-size="21" font-family="Georgia, serif" fill="#14505c">Teach metacognition</text>
+    <text x="448" y="554" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">+7 months</text>
+    <text x="448" y="580" font-weight="600" font-size="12.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">progress equivalent, explicitly taught, low cost</text>
+    <text x="448" y="628" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Move: plan &#8594; monitor &#8594; evaluate, built into</text>
+    <text x="448" y="648" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">classroom language until automatic.</text>
+    <text x="448" y="720" font-weight="500" font-size="12" font-family="Helvetica, Arial, sans-serif" fill="#767f89">EEF (2025); Veenman et al. (2006)</text>
+  </g>
+  <g>
+    <rect x="812" y="444" width="352" height="300" rx="8" fill="#fff" stroke="#d8d0c2"/>
+    <text x="836" y="494" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">6</text><text x="868" y="494" font-weight="700" font-size="21" font-family="Georgia, serif" fill="#14505c">Protect the struggle</text>
+    <text x="836" y="554" font-weight="700" font-size="30" font-family="Georgia, serif" fill="#b6491c">struggle &gt; fluency</text>
+    <text x="836" y="580" font-weight="600" font-size="12.5" font-family="Helvetica, Arial, sans-serif" fill="#44515f">errors during practice &#8594; durable learning &amp; transfer</text>
+    <text x="836" y="628" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">Move: say it aloud — &#8220;if this feels hard,</text>
+    <text x="836" y="648" font-weight="600" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#1d2733">that is the learning working.&#8221;</text>
+    <text x="836" y="720" font-weight="500" font-size="12" font-family="Helvetica, Arial, sans-serif" fill="#767f89">Bjork &amp; Bjork (2011); Kapur (2016); Deslauriers et al. (2019)</text>
+  </g>
+</svg>
